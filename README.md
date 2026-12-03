@@ -176,7 +176,7 @@ instead of overwriting them, and refresh the cue catalog after import.
 
 ## Star History
 
-<a href="https://github.com/opencue/skills/stargazers">
+<a href="https://www.star-history.com/?repos=opencue%2Fskills&amp;type=date">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/skills&amp;type=Date&amp;theme=dark">
     <img alt="GitHub Star History for opencue/skills" src="https://api.star-history.com/svg?repos=opencue/skills&amp;type=Date">
