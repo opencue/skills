@@ -173,3 +173,12 @@ instead of overwriting them, and refresh the cue catalog after import.
 
 - [cue](https://github.com/opencue/claude-code-skills) — the profile manager
 - [resources/mcps](../mcps/) — MCP server registry
+
+## Star History
+
+<a href="https://github.com/opencue/skills/stargazers">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=opencue/skills&amp;type=Date&amp;theme=dark">
+    <img alt="GitHub Star History for opencue/skills" src="https://api.star-history.com/svg?repos=opencue/skills&amp;type=Date">
+  </picture>
+</a>
