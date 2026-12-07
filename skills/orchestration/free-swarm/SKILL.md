@@ -74,8 +74,31 @@ rate drops below ~95%.
    silence warning — and in tmux (`FCC ◯ N fut`).
 5. **Collect**: `fcc-worker result <id>` per worker; `fcc-worker log <id>` on failure.
 6. **Verify yourself**: read each diff, run the checks. A worker's "done" is a claim.
-   Re-run or fix failed/`timeout`/`lost` workers yourself or with one retry.
-7. Report: per worker one line (done / fixed / failed), then what is verified.
+   Re-run failed / `timeout` / `stalled` / `denied` / `stopped` workers with
+   `fcc-worker retry <id>` (add `-m claude` when a free model already failed it).
+7. Report: per worker one line (done / taken over by Claude / failed), then what is verified.
+
+## Managing a running swarm
+
+`<id>` may be any unique part of the worker id or name (e.g. `ctl-a`); `all` targets every
+running worker.
+
+| Situation | Command |
+|---|---|
+| See every worker live (all sessions) | `fcc-worker top` — tmux: `prefix + F` popup |
+| One-shot overview | `fcc-worker status` |
+| Worker goes the wrong way / no longer needed | `fcc-worker stop <id\|all>` (no Claude takeover) |
+| Free model is too slow or weak for this task | `fcc-worker takeover <id\|all>` — re-runs it on Claude now |
+| Re-run a finished/stopped task | `fcc-worker retry <id> [-m claude\|<provider/model>]` |
+| Read output / debug | `fcc-worker result <id>`, `fcc-worker log <id>` |
+| Providers or models misbehaving | `fcc-worker diag` (add `--auto` to re-route now) |
+| Tidy up old runs | `fcc-worker clean [--days N]` |
+
+Act on what the status line shows: a `⚠ … csend` warning that keeps growing, a worker
+looping on the same step, or a free worker on a task that needs judgment → `takeover`.
+A worker that misunderstood the task → `stop`, fix the brief, `retry` or launch anew.
+The user can ask for any of these in plain words ("állítsd le", "add át Claude-nak",
+"futtasd újra Claude-dal") — map them to the commands above and confirm in one line.
 
 ## Free review (Codex-quota fallback)
 
