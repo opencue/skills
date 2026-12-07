@@ -1,7 +1,7 @@
 {
   "schema_version": "2.2",
   "counts": {
-    "skills": 575,
+    "skills": 576,
     "withTriggers": 313,
     "withCapability": 327,
     "withRequires": 26
@@ -4122,6 +4122,16 @@
         "mcps": []
       },
       "quality": "partial"
+    },
+    {
+      "id": "orchestration/free-swarm",
+      "name": "free-swarm",
+      "category": "orchestration",
+      "description": "Use when the user says \"ingyenes\", \"ingyen\", \"free swarm\", \"ingyenes swarm\", \"free workers\", \"fcc swarm\", \"kimi swarm\", or asks to run work on free models. Splits the task and fans it out to headless Claude Code workers on free models (Free Claude Code proxy: Kimi K3.1 Pro on NVIDIA NIM, OpenRouter/Cerebras fallbacks) via `fcc-worker`, then verifies the results itself.",
+      "source": "skills/orchestration/free-swarm/SKILL.md",
+      "tags": [],
+      "triggers": [],
+      "capability": "Use when the user says \"ingyenes\", \"ingyen\", \"free swarm\", \"ingyenes swarm\", \"free workers\", \"fcc swarm\", \"kimi swarm\", or asks to run work on free models. Splits the task and fans it out to headless Claude Code workers on free models (Free Claude Code proxy: Kimi K3.1 Pro on NVIDIA NIM, OpenRouter/Cerebras fallbacks) via `fcc-worker`, then verifies the results itself."
     },
     {
       "id": "orchestration/visual-ralph",

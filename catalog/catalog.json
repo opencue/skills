@@ -3,7 +3,7 @@
   "generated_at": "2026-11-25T09:27:36Z",
   "offline": true,
   "counts": {
-    "installed": 575,
+    "installed": 576,
     "upstream": 0,
     "mcps": 34
   },
@@ -4642,6 +4642,16 @@
       "name": "worker",
       "description": "\"[OMX] Use when a Codex session runs as an OMX Team worker (tmux pane spawned by $team) and needs the worker protocol: ACK, mailbox, and task lifecycle.\"",
       "source": "skills/orchestration/worker/SKILL.md",
+      "category": "orchestration",
+      "tags": [],
+      "triggers": [],
+      "links": []
+    },
+    {
+      "id": "orchestration/free-swarm",
+      "name": "free-swarm",
+      "description": "Use when the user says \"ingyenes\", \"ingyen\", \"free swarm\", \"ingyenes swarm\", \"free workers\", \"fcc swarm\", \"kimi swarm\", or asks to run work on free models. Splits the task and fans it out to headless Claude Code workers on free models (Free Claude Code proxy: Kimi K3.1 Pro on NVIDIA NIM, OpenRouter/Cerebras fallbacks) via `fcc-worker`, then verifies the results itself.",
+      "source": "skills/orchestration/free-swarm/SKILL.md",
       "category": "orchestration",
       "tags": [],
       "triggers": [],
