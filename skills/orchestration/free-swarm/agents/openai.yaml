@@ -1,0 +1,4 @@
+interface:
+  display_name: "Free swarm"
+  short_description: "Fan work out to headless Claude Code workers on free models (FCC: Kimi on NVIDIA NIM + fallbacks)."
+  default_prompt: "Split this into independent tasks and run them as a free swarm with fcc-worker, then verify the results."

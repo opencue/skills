@@ -1,6 +1,6 @@
 # cue/skills — Skill Library
 
-> 575 skills across 42 categories. The source of truth for all local skills used by [cue](https://github.com/opencue/claude-code-skills) profiles.
+> 576 skills across 42 categories. The source of truth for all local skills used by [cue](https://github.com/opencue/claude-code-skills) profiles.
 
 ## What's here
 
@@ -139,11 +139,11 @@ instead of overwriting them, and refresh the cue catalog after import.
 | `research` | 10 |
 | `vercel` | 9 |
 | `tools` | 8 |
+| `orchestration` | 7 |
 | `review` | 7 |
 | `video` | 7 |
 | `caveman` | 6 |
 | `github` | 6 |
-| `orchestration` | 6 |
 | `ssh` | 6 |
 | `strapi` | 6 |
 | `plan` | 5 |
