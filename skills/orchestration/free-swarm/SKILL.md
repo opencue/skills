@@ -28,6 +28,21 @@ command -v fcc-worker                   # the launcher
 - Models, fallbacks and keys live in `~/.fcc/.env` (Admin UI:
   http://127.0.0.1:8082/admin). Never print or echo API keys.
 
+Routing is automatic: `fcc-worker run` refreshes model health (`fcc-diag --auto`) when
+the cache is older than 15 minutes. Run it by hand to see the state:
+
+```bash
+fcc-worker diag          # add --auto to re-route now
+```
+
+It probes each model **directly at its provider** (not through FCC's queue), shows
+load, upstream errors and the client-facing success rate, puts the best healthy model
+first, and caches the healthy list in `~/.fcc/diag.json`. `fcc-worker run` spreads
+workers round-robin over that list — each worker gets a different model/provider, so
+one provider's rate limit does not throttle the whole swarm. Pin one with `-m <model>`.
+Upstream 429/503 counts are normal on free tiers; act only if the client-facing success
+rate drops below ~95%.
+
 ## Protocol
 
 1. **Split** the work into independent tasks with **disjoint files/dirs**. State the
@@ -37,10 +52,15 @@ command -v fcc-worker                   # the launcher
    never in a repo's primary checkout. Read-only workers may point at the checkout.
 3. **Launch all workers in one message**, each self-contained:
    ```bash
-   fcc-worker run -n <short-name> -d <dir> -a "<tools>" -t <seconds> "<task>"
+   fcc-worker run -n <short-name> -d <dir> -a read|write|"<tools>" -t <seconds> [-m <model>|claude] "<task>"
    ```
-   - `-a` defaults to read-only `Read,Glob,Grep`. For edits grant only what the task
-     needs, e.g. `Read,Glob,Grep,Edit,Write,Bash(npm test:*)`.
+   - `-a read` (default: `Read,Glob,Grep`) for lookups; `-a write` (`Read,Glob,Grep,Edit,Write,Bash`)
+     for edits — only in a worktree/scratch dir. An explicit comma list also works.
+   - `-m claude` runs that worker on real Claude (mixed swarm); `-m <provider/model>` pins a
+     free model; default is round-robin over the healthy models.
+   - **Automatic Claude takeover**: a free worker that times out, goes silent for 150 s
+     (`FCC_STALL`), fails, hits a denied tool, or claims done without a real tool call is
+     re-run on Claude automatically (`-F off` disables). The HUD shows "Claude átvette (…)".
    - Never pass or ask for `--dangerously-skip-permissions`.
    - `-t`: 600 for small tasks, 900–1200 for larger ones.
    - The task text names: goal, exact files it owns, files it must not touch, the
@@ -49,12 +69,27 @@ command -v fcc-worker                   # the launcher
    ```bash
    until ! fcc-worker status | grep -q running; do sleep 10; done; fcc-worker status
    ```
-   Workers show live in the Claude status line ("FCC swarm (ingyenes) · N fut") and in
-   tmux (`FCC ◯ N fut`).
+   Workers show live in the Claude status line — per worker: model, tool-call count,
+   elapsed time and the current step (`⎿ olvas foo.ts`, `⎿ futtat npm test`), with a
+   silence warning — and in tmux (`FCC ◯ N fut`).
 5. **Collect**: `fcc-worker result <id>` per worker; `fcc-worker log <id>` on failure.
 6. **Verify yourself**: read each diff, run the checks. A worker's "done" is a claim.
    Re-run or fix failed/`timeout`/`lost` workers yourself or with one retry.
 7. Report: per worker one line (done / fixed / failed), then what is verified.
+
+## Free review (Codex-quota fallback)
+
+When a review is due and Codex is out of quota, run it on the free models before
+falling back to a Claude reviewer:
+
+```bash
+fcc-worker review -d <worktree> -b origin/main [-f "<focus>"] [-t 1200]
+```
+
+Read-only (`Read,Glob,Grep` + `git diff/log/show`). The result ends with
+`VERDICT: CLEAN` or `VERDICT: BLOCKED`; treat any CRITICAL/HIGH finding as blocking,
+verify each finding against the code before acting on it, and use a Claude reviewer
+only if FCC is unavailable or its review fails.
 
 ## Expectations
 

@@ -4131,7 +4131,13 @@
       "source": "skills/orchestration/free-swarm/SKILL.md",
       "tags": [],
       "triggers": [],
-      "capability": "Use when the user says \"ingyenes\", \"ingyen\", \"free swarm\", \"ingyenes swarm\", \"free workers\", \"fcc swarm\", \"kimi swarm\", or asks to run work on free models. Splits the task and fans it out to headless Claude Code workers on free models (Free Claude Code proxy: Kimi K3.1 Pro on NVIDIA NIM, OpenRouter/Cerebras fallbacks) via `fcc-worker`, then verifies the results itself."
+      "capability": "Use when the user says \"ingyenes\", \"ingyen\", \"free swarm\", \"ingyenes swarm\", \"free workers\", \"fcc swarm\", \"kimi swarm\", or asks to run work on free models. Splits the task and fans it out to headless Claude Code workers on free models (Free Claude Code proxy: Kimi K3.1 Pro on NVIDIA NIM, OpenRouter/Cerebras fallbacks) via `fcc-worker`, then verifies the results itself.",
+      "notFor": "",
+      "links": [],
+      "requires": {
+        "mcps": []
+      },
+      "quality": "partial"
     },
     {
       "id": "orchestration/visual-ralph",
