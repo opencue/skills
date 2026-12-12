@@ -3,7 +3,7 @@
   "generated_at": "2026-11-25T09:27:36Z",
   "offline": true,
   "counts": {
-    "installed": 576,
+    "installed": 577,
     "upstream": 0,
     "mcps": 34
   },
@@ -6941,6 +6941,21 @@
         "stl"
       ],
       "triggers": [],
+      "links": []
+    },
+    {
+      "id": "design/site-redesign-demo",
+      "name": "site-redesign-demo",
+      "description": "Use when user says \"better demo of <url>\", \"redesign this site\", or \"csináljunk demót\". Builds a playful Vite+React+GSAP demo of a client site, keeping its brand.",
+      "source": "skills/design/site-redesign-demo/SKILL.md",
+      "category": "design",
+      "tags": [],
+      "triggers": [
+        "redesign demo",
+        "better demo of this site",
+        "pitch site for a client",
+        "csináljunk demót"
+      ],
       "links": []
     }
   ],
