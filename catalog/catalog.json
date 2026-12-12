@@ -3,7 +3,7 @@
   "generated_at": "2026-11-25T09:27:36Z",
   "offline": true,
   "counts": {
-    "installed": 576,
+    "installed": 577,
     "upstream": 0,
     "mcps": 34
   },
@@ -6941,6 +6941,21 @@
         "stl"
       ],
       "triggers": [],
+      "links": []
+    },
+    {
+      "id": "design/site-redesign-demo",
+      "name": "site-redesign-demo",
+      "description": "Build a much better, playful demo redesign of a client's existing small-business website (Vite + React + TanStack Router + GSAP), keeping their brand colors and real content, then deploy it as a noindex preview. Use when the user says \"make a better demo of <url>\", \"redesign this site\", \"csináljunk demót ennek az oldalnak\", or wants a pitch site for a prospect.",
+      "source": "skills/design/site-redesign-demo/SKILL.md",
+      "category": "design",
+      "tags": [],
+      "triggers": [
+        "redesign demo",
+        "better demo of this site",
+        "pitch site for a client",
+        "csináljunk demót"
+      ],
       "links": []
     }
   ],
