@@ -1,6 +1,6 @@
 ---
 name: site-redesign-demo
-description: "Build a much better, playful demo redesign of a client's existing small-business website (Vite + React + TanStack Router + GSAP), keeping their brand colors and real content, then deploy it as a noindex preview. Use when the user says \"make a better demo of <url>\", \"redesign this site\", \"csináljunk demót ennek az oldalnak\", or wants a pitch site for a prospect."
+description: "Use when user says \"better demo of <url>\", \"redesign this site\", or \"csináljunk demót\". Builds a playful Vite+React+GSAP demo of a client site, keeping its brand."
 category: design
 triggers:
   - redesign demo
@@ -130,7 +130,12 @@ in the footer, the same way as the agency's other sites.
 ## 8. Ship
 
 - Put the code in a private repo; land later changes through PRs.
-- Deploy the demo with one CLI deploy (`vercel deploy --prod`) and set
+- **Publishing needs explicit permission.** A request to redesign a site does not
+  authorize putting it online. Ask before the first deploy, and check that the
+  linked project is a separate demo project, never the client's live one
+  (`vercel project ls`, `.vercel/project.json`). A production deploy to the wrong
+  project replaces the client's real site.
+- Once approved, deploy the demo with one CLI deploy (`vercel deploy --prod`) and set
   `git.deploymentEnabled: false` in `vercel.json`, so merges do not trigger paid
   builds.
 - Add an SPA rewrite that skips static folders:
