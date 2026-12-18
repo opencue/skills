@@ -36,7 +36,6 @@ a new category, `meta/` is the safe fallback for cross-cutting tooling.
 | Category | When to use |
 |---|---|
 | `caveman` | Token-compression style/communication tweaks |
-| `colony` | Multi-agent coordination, file claims, handoffs |
 | `content` | Content generation (writers, copy, marketing) |
 | `deployment` | Coolify, Hostinger deploy, infra automation |
 | `design` | UI/UX, visual systems, brandkit, image-gen, design tokens |
@@ -187,7 +186,7 @@ Any skill whose subject is a **tool / library / framework / open-source
 repo** that has its own community. Examples: `just`, `pnpm`, `git`,
 `playwright`, `stripe`, `obsidian-cli`, `medusa`, `coolify`, `supabase`,
 `docker`. NOT for skills that are inherently personal-workflow
-(`workspace-recipes`, `colony-prompts`, `soul`, `note`, `hud`), those
+(`workspace-recipes`, `soul`, `note`, `hud`), those
 have no upstream.
 
 ### Procedure
@@ -245,7 +244,7 @@ sneakily merged.
   name to the `name` field in frontmatter (the harness expects this).
 - **MCP catalog names:** match the registered MCP name (`mcpServers.<key>`
   in `~/.claude.json` or `~/.codex/config.toml`).
-- **Avoid plurals.** `colony` not `colonies`. `review` not `reviews`.
+- **Avoid plurals.** `review` not `reviews`.
 - **Avoid the word "skill"** inside skill names. Just describe what it does.
 
 ## What NOT to do

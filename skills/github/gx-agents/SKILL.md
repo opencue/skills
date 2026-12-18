@@ -41,6 +41,11 @@ Re-run the radar before expanding file scope, taking a handoff, or starting the
 final finish flow. `who_owns` can lag an uncommitted edit, so cross-check another
 lane's dirty files in `list_agents`.
 
+If the repo enabled shared locks (`gx locks shared-enable`), the radar also
+shows remote `agent/*` lanes and owners from other machines. Pass `max_bytes`
+to `my_context` to bound its output; if it is not `complete`, fetch full peer
+details only for the files you need.
+
 ## Collaboration contract
 
 - Give every mutating agent a separate branch/worktree and an explicit file

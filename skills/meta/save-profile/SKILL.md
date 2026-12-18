@@ -20,7 +20,7 @@ cue create-profile <name> \
   --description "Frontend work for project X" \
   --inherits core \
   --skills design/ui-ux-pro-max,research/find-skills,content/playwright \
-  --mcps gbrain,colony \
+  --mcps gbrain,context7 \
   --pin
 ```
 

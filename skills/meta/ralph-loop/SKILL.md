@@ -66,7 +66,7 @@ succeeds."). Stop-check `--until` is the machine-truth that ends the loop.
 ## Already in your stack
 
 cue ships a `/loop` skill (interval / self-paced reruns of a prompt or slash
-command) and `codex-fleet` for multi-agent orchestration, you can drive a
+command), so you can drive a
 Ralph loop natively without an external repo. This skill's script is the
 zero-dependency fallback.
 
