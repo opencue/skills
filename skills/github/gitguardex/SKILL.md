@@ -1,10 +1,11 @@
 ---
 name: gitguardex
 description: >
-  Use only in GitGuardex-managed repositories when starting, repairing, or
-  finishing agent work: isolated worktree lanes, file claims, ownership checks,
-  heavy-job queueing, compact handoffs, gated PR finish, and PR impact/risk
-  scores. NOT for general Git help or code-quality review.
+  Use when user says "gx", "gitguardex", "start a lane", "gx branch start",
+  "claim files", "finish the branch", "gx finish", or "repair gx". Only in
+  GitGuardex-managed repositories: isolated worktree lanes, file claims,
+  ownership checks, heavy-job queueing, compact handoffs, gated PR finish, and
+  PR impact/risk scores. NOT for general Git help or code-quality review.
 category: github
 ---
 
