@@ -13,7 +13,7 @@ category: orchestration
 
 Run a swarm of **headless Claude Code workers on free models** through the local
 Free Claude Code (FCC) proxy. The main session stays planner and verifier; the
-workers do the bounded, checkable pieces. Nothing here spends Claude or Codex quota.
+workers do the bounded, checkable pieces. The main session uses its usual quota.
 
 ## Preconditions (check once, fast)
 
@@ -24,7 +24,7 @@ command -v fcc-worker                   # the launcher
 
 - Not active → `systemctl --user restart fcc-server`, then re-check.
 - `fcc-worker` or the service missing → FCC is not installed on this machine. Say so
-  in one line and fall back to the normal swarm lane (Codex, then Claude agents).
+  in one line and stop. Never silently substitute paid agents.
 - Models, fallbacks and keys live in `~/.fcc/.env` (Admin UI:
   http://127.0.0.1:8082/admin). Never print or echo API keys.
 
@@ -43,29 +43,75 @@ one provider's rate limit does not throttle the whole swarm. Pin one with `-m <m
 Upstream 429/503 counts are normal on free tiers; act only if the client-facing success
 rate drops below ~95%.
 
-## Protocol
+## Default protocol: free only
+
+Plan and verify here. Send only authorized, non-secret inputs. Give independent
+workers short briefs with owned files and acceptance criteria. Use separate
+worktrees for writes. Launch one batch, one row per independent task:
+
+```text
+free | routes | /path/to/repo | read | Find the entry point; return file:line
+free | docs | /path/to/worktree | write | Update the setup example in README.md
+```
+
+Run `fcc-worker swarm --lean -f tasks.txt [-c 'trusted local check']`.
+Optional `-c` checks writers only (Linux bwrap, read-only /work, no network).
+This waits, retries on free models only and returns one short
+line per worker. No paid takeover. Read the actual changes, inspect `result ID`
+only for missing evidence or errors, and run integration checks yourself.
+Do not use the paid options below unless the user requests mixed mode.
+
+## Optional protocol: mixed mode with paid takeover
 
 1. **Split** the work into independent tasks with **disjoint files/dirs**. State the
    split in one short list before launching. Default 3, max 4 at once
    (`PROVIDER_MAX_CONCURRENCY=4`; more only queues).
 2. **Isolate edits.** Workers that edit files run in a git worktree or scratch dir,
    never in a repo's primary checkout. Read-only workers may point at the checkout.
-3. **Launch all workers in one message**, each self-contained:
-   ```bash
-   fcc-worker run -n <short-name> -d <dir> -a read|write|"<tools>" -t <seconds> [-m <model>|claude] "<task>"
+3. **Launch all workers with ONE `fcc-worker swarm` call** (preferred over several `run`
+   calls), each task self-contained. Write a task file, one task per line
+   `KIND | NAME | DIR | ACCESS | TASK` (`#` lines are comments; TASK is text or
+   `@brief.md` for a multi-line brief):
    ```
+   # kind | name | dir | access | task
+   free   | docs     | ~/wt/a | write | Write the install section of README.md
+   codex  | refactor | ~/wt/b | write | @brief-b.md
+   claude | auth-fix | ~/wt/c | write | @brief-c.md
+   ```
+   ```bash
+   fcc-worker swarm -f tasks.txt [-t <seconds>] [-w]
+   ```
+   Every line is validated before anything starts (a typo launches nothing); it prints
+   `KIND NAME ID` per worker. `-w`/`--wait` blocks until all finish, prints each result
+   (last 15 lines) and exits 0 only if all are done, else 1. All kinds show in the same HUD.
+   **Pick KIND per task:**
+   - `free` (free Claude Code) / `codex` (free Codex CLI) — easy, search, mechanical or
+     well-scoped work with a clear check.
+   - `claude` (real Claude, takes no FCC slot) — hard logic, security, cross-file
+     reasoning, or a task a free worker already failed.
+
+   A single worker: `run`:
+   ```bash
+   fcc-worker run -n <short-name> -d <dir> -a read|write|"<tools>" -t <seconds> [-m <model>|claude] [-e codex] "<task>"
+   ```
+   - `-e codex` runs the free attempt as Codex CLI (`fcc-codex exec`, lean
+     `~/.fcc/codex-home`: no AGENTS.md, skills, MCP, plugins or hooks) instead of Claude
+     Code; same routing, retry and Claude takeover; HUD shows `Codex · <model>`. Codex
+     workers take **no `msg`**; stall limit `FCC_CODEX_STALL` (default 300 s).
+   - `-m <model>` pinned to a model FCC does not list is rejected at launch.
    - `-a read` (default: `Read,Glob,Grep`) for lookups; `-a write` (`Read,Glob,Grep,Edit,Write,Bash`)
      for edits — only in a worktree/scratch dir. An explicit comma list also works.
    - `-m claude` runs that worker on real Claude (mixed swarm); `-m <provider/model>` pins a
      free model; default is round-robin over the healthy models.
    - **Automatic Claude takeover**: a free worker that times out, goes silent for 150 s
-     (`FCC_STALL`), fails, hits a denied tool, or claims done without a real tool call is
+     (`FCC_STALL`), fails, hits a denied tool, claims done without a real tool call, or (write task) claims done but changed no file is
      re-run on Claude automatically (`-F off` disables). The HUD shows "Claude átvette (…)".
    - Never pass or ask for `--dangerously-skip-permissions`.
    - `-t`: 600 for small tasks, 900–1200 for larger ones.
    - The task text names: goal, exact files it owns, files it must not touch, the
      check that proves it done, and "do not commit, do not push".
-4. **Wait without polling in a tight loop** — one background wait:
+4. **Wait** — with `swarm -w` this is already done. Otherwise, without polling in a tight
+   loop, one background wait:
    ```bash
    until ! fcc-worker status | grep -q running; do sleep 10; done; fcc-worker status
    ```
@@ -87,7 +133,10 @@ running worker.
 |---|---|
 | See every worker live (all sessions) | `fcc-worker top` — tmux: `prefix + F` popup |
 | One-shot overview | `fcc-worker status` |
+| Launch a mixed swarm from a task file | `fcc-worker swarm -f FILE [-t SECONDS]` |
+| Launch and wait for all (results printed, exit 0 only if all done) | `fcc-worker swarm -f FILE -w` (`--wait`) |
 | Worker goes the wrong way / no longer needed | `fcc-worker stop <id\|all>` (no Claude takeover) |
+| Worker needs an extra instruction or a correction | `fcc-worker msg <id\|all> "text"` — delivered after its current tool call; a takeover gets it in the handoff; not for `-e codex`/`codex` workers |
 | Free model is too slow or weak for this task | `fcc-worker takeover <id\|all>` — re-runs it on Claude now |
 | Re-run a finished/stopped task | `fcc-worker retry <id> [-m claude\|<provider/model>]` |
 | Read output / debug | `fcc-worker result <id>`, `fcc-worker log <id>` |
@@ -106,10 +155,17 @@ When a review is due and Codex is out of quota, run it on the free models before
 falling back to a Claude reviewer:
 
 ```bash
-fcc-worker review -d <worktree> -b origin/main [-f "<focus>"] [-t 1200]
+fcc-worker review -d <worktree> -b origin/main [-t 1200]               # BugHunter (default)
+fcc-worker review -d <worktree> -b origin/main -r classic [-f "<focus>"]
 ```
 
-Read-only (`Read,Glob,Grep` + `git diff/log/show`). The result ends with
+The default role (`-r auto`) is the GitGuardex BugHunter when gitguardex (`gx`) is installed, else the classic review. BugHunter: `fcc-bughunter` builds the prompt from gitguardex's
+`src/review/bug-hunter.js` (installed gx first, `GUARDEX_BUG_HUNTER_JS` overrides), the worker reviews
+only the diff, and the same validator decides the verdict: any finding anchored to a changed line, an
+unparseable answer or a truncated diff is BLOCKED, as with `gx --gate-review`. A non-clean free review
+is confirmed by Claude. `fcc-worker result <id>` ends with the validated findings.
+
+The classic role is read-only (`Read,Glob,Grep` + `git diff/log/show`). The result ends with
 `VERDICT: CLEAN` or `VERDICT: BLOCKED`; treat any CRITICAL/HIGH finding as blocking,
 verify each finding against the code before acting on it, and use a Claude reviewer
 only if FCC is unavailable or its review fails.
