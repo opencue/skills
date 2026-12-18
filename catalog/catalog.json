@@ -3,7 +3,7 @@
   "generated_at": "2026-11-25T09:27:36Z",
   "offline": true,
   "counts": {
-    "installed": 577,
+    "installed": 576,
     "upstream": 0,
     "mcps": 34
   },
@@ -4678,16 +4678,6 @@
         "fleet",
         "multi-agent"
       ],
-      "triggers": [],
-      "links": []
-    },
-    {
-      "id": "orchestration/codex-fleet-login",
-      "name": "codex-fleet-login",
-      "description": "'Use when user says \"codex fleet login\", \"log into codex accounts\", or \"/codex-fleet-login\", or wants to onboard Codex CLI accounts via kitty terminals running codex login and the OAuth URL.'",
-      "source": "skills/orchestration/codex-fleet-login/SKILL.md",
-      "category": "orchestration",
-      "tags": [],
       "triggers": [],
       "links": []
     },

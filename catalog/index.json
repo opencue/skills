@@ -1,10 +1,10 @@
 {
   "schema_version": "2.2",
   "counts": {
-    "skills": 577,
-    "withTriggers": 313,
+    "skills": 576,
+    "withTriggers": 312,
     "withCapability": 328,
-    "withRequires": 26
+    "withRequires": 25
   },
   "skills": [
     {
@@ -4179,26 +4179,6 @@
         ]
       },
       "quality": "good"
-    },
-    {
-      "id": "orchestration/codex-fleet-login",
-      "name": "codex-fleet-login",
-      "category": "orchestration",
-      "description": "Use when user says \"codex fleet login\", \"log into codex accounts\", or \"/codex-fleet-login\", or wants to onboard Codex CLI accounts via kitty terminals running codex login and the OAuth URL.",
-      "source": "skills/orchestration/codex-fleet-login/SKILL.md",
-      "tags": [],
-      "triggers": [
-        "codex fleet login",
-        "log into codex accounts",
-        "/codex-fleet-login"
-      ],
-      "capability": "",
-      "notFor": "",
-      "links": [],
-      "requires": {
-        "mcps": []
-      },
-      "quality": "partial"
     },
     {
       "id": "orchestration/pipeline",
