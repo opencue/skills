@@ -2,7 +2,7 @@
   "schema_version": "2.2",
   "counts": {
     "skills": 577,
-    "withTriggers": 351,
+    "withTriggers": 352,
     "withCapability": 513,
     "withRequires": 29
   },
@@ -8420,17 +8420,26 @@
       "id": "github/gitguardex",
       "name": "gitguardex",
       "category": "github",
-      "description": "Use only in GitGuardex-managed repositories when starting, repairing, or finishing agent work: isolated worktree lanes, file claims, ownership checks, heavy-job queueing, compact handoffs, gated PR finish, and PR impact/risk scores. NOT for general Git help or code-quality review.",
+      "description": "Use when user says \"gx\", \"gitguardex\", \"start a lane\", \"gx branch start\", \"claim files\", \"finish the branch\", \"gx finish\", or \"repair gx\". Only in GitGuardex-managed repositories: isolated worktree lanes, file claims, ownership checks, heavy-job queueing, compact handoffs, gated PR finish, and PR impact/risk scores. NOT for general Git help or code-quality review.",
       "source": "skills/github/gitguardex/SKILL.md",
       "tags": [],
-      "triggers": [],
-      "capability": "Use only in GitGuardex-managed repositories when starting, repairing, or finishing agent work: isolated worktree lanes, file claims, ownership checks, heavy-job queueing, compact handoffs, gated PR finish, and PR impact/risk scores",
+      "triggers": [
+        "gx",
+        "gitguardex",
+        "start a lane",
+        "gx branch start",
+        "claim files",
+        "finish the branch",
+        "gx finish",
+        "repair gx"
+      ],
+      "capability": "Only in GitGuardex-managed repositories: isolated worktree lanes, file claims, ownership checks, heavy-job queueing, compact handoffs, gated PR finish, and PR impact/risk scores",
       "notFor": "NOT for general Git help or code-quality review.",
       "links": [],
       "requires": {
         "mcps": []
       },
-      "quality": "partial"
+      "quality": "good"
     },
     {
       "id": "github/gx-agents",
