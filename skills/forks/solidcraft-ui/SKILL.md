@@ -1,9 +1,7 @@
 ---
 name: solidcraft-ui
 description: >-
-  Use only while working in the solidcraft project. Use when adding or changing a SolidCraft dialog, panel, menu,
-  overlay, canvas, camera input, slider, icon or colour in crates/ui-egui. Covers the single UI container, the UI
-  kit, navigation::handle, theme tokens, command icons and UI scenarios.
+  Use when user says "add UI element", "change dialog", or "update panel". Add or change SolidCraft UI elements. Use only while working in the solidcraft project.
 category: forks
 ---
 

@@ -2,7 +2,8 @@
 slug: muapi-ugc-video-factory
 name: muapi-ugc-video-factory
 version: "1.0.0"
-description: Use when the user wants a 9:16 UGC-style video ad from a person photo, product photo, and optional script — builds a lifestyle hero image, then animates it with native spoken audio.
+description: >-
+  Use when user says "make a UGC video ad", "9:16 ad from my product photo", or "UGC with spoken audio". Builds a lifestyle hero image from a person photo, product photo and optional script, then animates it into a 9:16 UGC-style video with native spoken audio.
 acceptLicenseTerms: true
 category: media
 ---

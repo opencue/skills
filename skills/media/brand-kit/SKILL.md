@@ -2,7 +2,10 @@
 slug: muapi-brand-kit
 name: muapi-brand-kit
 version: "1.0.0"
-description: Use when the user wants a cohesive brand visual kit — logo concept, color palette moodboard, and typography pairing suggestions.
+description: >-
+  Use when user says "create a brand kit", "brand identity design", or "logo and
+  colors". Generates a cohesive brand visual kit with logo concepts, color palette
+  moodboard, and typography pairing suggestions. NOT for product photos.
 acceptLicenseTerms: true
 category: media
 ---

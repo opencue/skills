@@ -3,11 +3,7 @@ name: desktop-commander-knowledge-base
 version: 0.1.0
 audience: agent
 description: >-
-  Create and maintain a Markdown knowledge base that any AI agent can read, search, and update. Use when the user
-  wants to start a knowledge base, add or update notes, organize docs/notes for an agent or LLM to consume, build
-  an index of notes, or run a cleanup/maintenance pass on an existing MD knowledge base. Triggers include "knowledge
-  base", "KB", "notes for the agent", "index of notes", "second brain", "docs for AI context", "add a note", "update
-  the KB".
+  Use when user says "create knowledge base", "add note to KB", "organize docs for AI", or "index my notes". Builds and maintains an agent-readable Markdown knowledge base with atomic notes, stable IDs, and an index for retrieval. Use only while working in the desktop-commander project.
 category: forks
 ---
 

@@ -2,7 +2,11 @@
 slug: muapi-ugc-ads-workflow
 name: muapi-ugc-ads-workflow
 version: "1.0.0"
-description: Use when the user wants a UGC (user-generated content) video ad — combines a human selfie and a product image, then generates a video script and an animated ad.
+description: >-
+  Use when user says "make a UGC video", "talking head ad", or "influencer
+  content". Creates user-generated content video ads by combining human and
+  product images, then generates a video script and animated ad. NOT for
+  professional studio-style productions.
 acceptLicenseTerms: true
 category: media
 ---

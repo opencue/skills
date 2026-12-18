@@ -2,7 +2,8 @@
 slug: muapi-seedance-2
 name: muapi-seedance-2
 version: "0.3.0"
-description: Use when generating video with Seedance 2.0 (ByteDance) across Chinese, Global, and VIP tiers — text-to-video, image-to-video, first-last-frame, omni reference, character training, and video editing.
+description: >-
+  Use when user says "make a seedance video", "cinematic AI video", or "ByteDance video". Generates video with Seedance 2.0 across tiers for text-to-video, image-to-video, first-last-frame, omni reference, character training, and video editing.
 acceptLicenseTerms: true
 category: media
 ---

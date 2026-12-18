@@ -1,7 +1,8 @@
 ---
 name: muapi-ui-design
 version: 0.1.0
-description: Use when the user wants to generate high-fidelity UI/UX mockups for mobile and web apps using Atomic Design principles — creates wireframes and design systems via muapi.ai
+description: >-
+  Use when user says "make a UI mockup", "mobile app design", or "website wireframe". Generates high-fidelity UI/UX mockups for mobile and web apps using Atomic Design principles.
 category: media
 ---
 

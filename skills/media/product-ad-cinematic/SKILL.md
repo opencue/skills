@@ -2,7 +2,8 @@
 slug: muapi-product-ad-cinematic
 name: muapi-product-ad-cinematic
 version: "1.0.0"
-description: Use when the user wants a cinematic 5–10s product ad from a product photo + brand brief.
+description: >-
+  Use when user says "cinematic product ad", "product video from my photo", or "5 second brand ad". Creates a cinematic 5-10 second product ad from a product photo and a brand brief.
 acceptLicenseTerms: true
 category: media
 ---

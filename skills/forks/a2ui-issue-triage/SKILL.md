@@ -1,10 +1,10 @@
 ---
 name: a2ui-issue-triage
 description: >-
-  Use only while working in the a2ui project. Automates the triage of GitHub issues in the A2UI repository. Helps
-  the oncall engineer by fetching untriaged issues, generating AI-suggested priorities, assignees, and responses,
-  launching a local review dashboard, and bulk-applying approved decisions to GitHub. Use when tasked with triaging
-  new GitHub issues or managing the repository backlog.
+  Use when user says "triage issues", "review bug reports",
+  or "manage the backlog". Automates triage of GitHub issues in the A2UI
+  repository with AI-suggested priorities, assignees, and responses using a
+  local review dashboard. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

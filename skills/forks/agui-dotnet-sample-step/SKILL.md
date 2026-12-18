@@ -1,12 +1,7 @@
 ---
 name: agui-dotnet-sample-step
 description: >-
-  Use only while working in the ag-ui project. Add a GettingStarted sample Step (a Server/Client pair) to the AG-UI
-  .NET SDK that demonstrates one protocol feature the way we want users to write it. USE FOR: adding a new samples/GettingStarted/StepNN_<Name>
-  Server+Client pair, wiring it into AGUI.slnx and the integration-test project, giving it a deterministic FakeChatClient
-  for replay, and registering it in the Step tables in AGENTS.md / docs/architecture.md. DO NOT USE FOR: the replay/Verify
-  integration-test mechanics (use agui-dotnet-integration-tests), the dojo scenarios under samples/AGUIClientServer
-  (use agui-dojo), or protocol/wire changes the sample exercises (use agui-dotnet-wire-types / agui-dotnet-transport).
+  Use when user says "add gettingstarted step", "sample step server client", "fake chat client", or "register step table". Adds a GettingStarted sample Step (Server+Client pair) demonstrating one AG-UI protocol feature with deterministic FakeChatClient for replay tests. Use only while working in the ag-ui project. DO NOT USE FOR integration-test mechanics, dojo scenarios, or protocol/wire changes.
 category: forks
 ---
 

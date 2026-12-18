@@ -1,8 +1,7 @@
 ---
 name: stitch-shadcn-ui
 description: >-
-  Expert guidance for integrating and building applications with shadcn/ui components, including component discovery,
-  installation, customization, and best practices.
+  Use when user says "shadcn component", "install ui kit", or "tailwind component". Expert guidance for shadcn/ui integration.
 category: forks
 ---
 

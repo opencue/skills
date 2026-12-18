@@ -1,6 +1,8 @@
 ---
 name: visual-ralph
-description: "[OMX] Use when the user wants Codex to build or restyle frontend UI through a Visual Ralph loop, matching a reference or live URL via $ralph with visual verdict and pixel-diff evidence."
+description: >-
+  Use when user says "visual ralph", "frontend UI", or "visual verdict".
+  Builds or restyles frontend UI through Visual Ralph loops with pixel-diff evidence.
 category: orchestration
 ---
 

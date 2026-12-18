@@ -1,6 +1,9 @@
 ---
 name: strapi-content-api
-description: 'Use when consuming a Strapi v5 backend over HTTP: REST endpoints, the populate/filters/sort/pagination params, GraphQL setup, API tokens, and permissions.'
+description: >-
+  Use when user says "query Strapi", "fetch Strapi data", "call REST Strapi",
+  or "Strapi GraphQL". Queries Strapi v5 backend via REST endpoints with
+  populate, filters, sort, pagination support, and sets up GraphQL with API tokens.
 tags: [strapi, rest-api, graphql, content-api, headless-cms]
 ---
 

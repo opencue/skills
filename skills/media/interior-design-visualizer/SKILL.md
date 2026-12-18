@@ -2,7 +2,8 @@
 slug: muapi-interior-design-visualizer
 name: muapi-interior-design-visualizer
 version: "1.0.0"
-description: Use when the user wants to visualize interior design by generating an empty room and filling it with stylish furniture and decor, or by redesigning an existing room.
+description: >-
+  Use when user says "redesign my room", "interior visualization", or "furnish a room". Visualizes interior design by generating empty rooms and styling them with furniture, or redesigning existing rooms.
 acceptLicenseTerms: true
 category: media
 ---

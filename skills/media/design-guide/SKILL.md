@@ -2,7 +2,8 @@
 slug: muapi-design-guide
 name: muapi-design-guide
 version: "1.0.0"
-description: Create a complete brand design guide — color palette, typography pairings, UI component previews, and visual identity rules with example mockups.
+description: >-
+  Use when user says "make a brand guide", "design system", or "color palette". Creates complete brand design guides with color palettes, typography pairings, UI components, and visual identity rules.
 acceptLicenseTerms: true
 ---
 

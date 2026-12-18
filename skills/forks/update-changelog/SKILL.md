@@ -1,10 +1,7 @@
 ---
 name: update-changelog
 description: >-
-  Use only while working in the a2ui project. Instructions and best practices for updating CHANGELOG.md files across
-  A2UI packages. Use when adding or modifying a CHANGELOG.md file, when a PR adds, modifies, deprecates, or removes
-  public exports or consumer-observable behavior in a published package, or when resolving merge conflicts in a
-  CHANGELOG.md file.
+  Use when user says "update changelog", "write changelog", or "fix changelog merge". Update CHANGELOG.md files for A2UI packages. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

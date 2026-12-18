@@ -1,7 +1,11 @@
 ---
 name: cuopt-numerical-optimization-api-python
 version: "26.08.00"
-description: Use when the user asks to solve LP, MILP, or QP problems with the Python API — linear or quadratic objectives, linear constraints, integer variables, scheduling, or resource allocation.
+description: >-
+  Use when user says "solve this LP with cuOpt", "run MILP in Python", or
+  "optimize with QP API". Handles linear or quadratic objectives, linear
+  constraints, integer variables, scheduling, and resource allocation. NOT for
+  formulating problems.
 category: nvidia
 ---
 

@@ -1,14 +1,7 @@
 ---
 name: agui-dotnet-integration-tests
 description: >-
-  Use only while working in the ag-ui project. Write integration tests for the AG-UI .NET SDK. USE FOR: adding a
-  new AG-UI event type and covering it end-to-end, testing SSE or protobuf streaming through the hosting pipeline,
-  verifying AGUIChatClient maps events to ChatResponseUpdate, multi-turn conversation tests, parameterizing a test
-  over Json/Protobuf transports, adding or updating a GettingStarted sample replay/Verify snapshot. Covers: WebApplicationFactory
-  + DelegatingStreamingChatClient setup, IChatClient-based assertions with Assert.Collection, TransportFormat [Theory]
-  (Json/Protobuf), recording/replay capture infrastructure, and the 8-capture-point Verify baselines. DO NOT USE
-  FOR: unit tests of event serialization (use tests/AGUI.Abstractions.UnitTests) or stream-conversion unit tests
-  (use tests/AGUI.Server.UnitTests).
+  Use when user says "test AG-UI .NET", "write integration tests", or "verify SDK streaming". Writes end-to-end integration tests for the AG-UI .NET SDK with SSE/protobuf streaming, event mapping verification, and 8-capture-point snapshot testing. Use only while working in the ag-ui project. DO NOT USE FOR: unit tests of event serialization or stream-conversion unit tests.
 category: forks
 ---
 

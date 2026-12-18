@@ -2,7 +2,8 @@
 slug: muapi-multi-angle-shots
 name: muapi-multi-angle-shots
 version: "1.0.0"
-description: Generate a complete set of multi-angle product shots — front, side, back, top-down, and 45-degree perspective — for full product visualization.
+description: >-
+  Use when user says "show product from all angles", "multi angle shots", or "product photos". Generates complete multi-angle product shots including front, side, back, top-down, and 45-degree views.
 acceptLicenseTerms: true
 ---
 

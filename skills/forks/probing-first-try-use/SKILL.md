@@ -1,13 +1,7 @@
 ---
 name: probing-first-try-use
 description: >-
-  Use only while working in the ffmpeg-skill project. Find the places where an agent that has not read the docs
-  gets an ffmpeg-skill tool wrong on the first try — having a fresh agent write calls blind from each tool's name
-  and one line about it, running them with tests/first_try.py, reading the calls that ran as carefully as the ones
-  that failed, teaching each miss through a help string or the shared hint, and recording it in docs/stumbles.jsonl
-  so a test replays it. Use when asked how usable the tools are, before promoting a tool from beta to stable, after
-  adding or renaming options, at the weekly measurement, or when a user reports that an agent "kept guessing the
-  wrong flag".
+  Use when user says "probe first-try tool use", "run a first-try agent round", or "find where agents guess flags". Finds where a fresh agent gets ffmpeg-skill tools wrong on the first try by having them write calls blind, running the calls, and teaching misses through help strings and docs/stumbles.jsonl. Use only while working in the ffmpeg-skill project.
 category: forks
 ---
 

@@ -1,7 +1,8 @@
 ---
 name: cuopt-user-rules
 version: "26.08.00"
-description: Use when an end user is calling NVIDIA cuOpt (routing/LP/MILP/QP/install/server); base rules for those flows. Not for cuOpt internals — use cuopt-developer for those.
+description: >-
+  Use when user says "use cuOpt routing", "install cuOpt server", or "solve LP problems". Base rules for cuOpt flows (routing, LP, MILP, QP, install, server). NOT for cuOpt internals — use cuopt-developer for those.
 category: nvidia
 ---
 

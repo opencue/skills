@@ -1,7 +1,8 @@
 ---
 name: muapi-workflow
 version: 0.1.0
-description: Use when the user wants to build, run, or visualize multi-step AI generation workflows — chain image generation, video creation, enhancement, and editing into automated node-graph pipelines.
+description: >-
+  Use when user says "build a generation workflow", "chain image and video steps", or "run a node-graph pipeline". Builds, runs and visualizes multi-step AI generation workflows that chain image generation, video creation, enhancement and editing into automated pipelines.
 category: media
 ---
 

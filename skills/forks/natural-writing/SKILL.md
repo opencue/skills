@@ -1,9 +1,7 @@
 ---
 name: natural-writing
 description: >-
-  Use only while working in the a2ui project. Contains well-defined rules for creating natural, accurate, and readable
-  writing. Use this skill whenever authoring longer text, including reports, PR descriptions, READMEs, system designs,
-  analysis documents, or general documentation.
+  Use when user says "write report", "draft documentation", or "edit text". Create natural, accurate, readable writing. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

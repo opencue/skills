@@ -1,9 +1,7 @@
 ---
 name: pr-hygiene
 description: >-
-  Use only while working in the a2ui project. Enforces pull request scope, atomicity, and software design standards
-  distilled from human reviewer feedback across A2UI pull requests. Use when authoring, preparing, splitting, or
-  reviewing a pull request, or when a change introduces new modules, abstractions, or comments.
+  Use when user says "review PR", "split PR", or "fix PR scope". Enforce PR scope, atomicity, and design standards. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

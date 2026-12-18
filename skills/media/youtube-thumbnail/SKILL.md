@@ -2,7 +2,8 @@
 slug: muapi-youtube-thumbnail
 name: muapi-youtube-thumbnail
 version: "1.0.0"
-description: Use when the user wants a high-CTR YouTube thumbnail — striking imagery, bold text placement, and emotional face/subject if needed.
+description: >-
+  Use when user says "make a youtube thumbnail", "YT cover image", or "video thumbnail". Creates high-CTR YouTube thumbnails with striking imagery, bold text placement, and emotional faces or subjects.
 acceptLicenseTerms: true
 category: media
 ---

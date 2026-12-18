@@ -1,14 +1,9 @@
 ---
 name: shipping-across-surfaces
 description: >-
-  Use only while working in the ffmpeg-skill project. Land a change everywhere the same fact is stated — enumerating
-  the full surface inventory (landing copy, docs, machine-readable summaries, changelog badges repeated across every
-  page, sitemap, README, descriptions embedded in code, and untyped frontend consumers of typed responses), generating
-  a surface instead of restating it, drift tests where you cannot generate, never hand-maintaining a copy of a surface
-  another codebase owns, shipping a paired PR when you change a format a different codebase decodes, and keeping
-  overloaded product words apart. Use when adding or renaming a user-facing feature, editing product/marketing copy
-  or docs, renaming a serialized response field, changing a serialization or share-link format, wiring one repo's
-  output into another's checks, or reviewing a PR that touched only one place a fact appears.
+  Use when user says "rename this feature everywhere", "update the docs and landing copy", or "which places mention
+  this". Lists every surface that states a fact (docs, README, changelog, sitemap, code strings) and keeps them in
+  sync via generation or drift tests. Use only while working in the ffmpeg-skill project.
 category: forks
 ---
 

@@ -1,10 +1,7 @@
 ---
 name: coding-principles
 description: >-
-  Use only while working in the a2ui project. Enforces engineering, architecture, public API, and code quality standards
-  distilled from human reviewer feedback across A2UI pull requests. Use when authoring new code, refactoring, addressing
-  review feedback, or reviewing PR diffs. Don't use for release publishing or spec blueprint generation without
-  code or PR changes.
+  Use when user says "review a PR diff", "address review feedback", or "check code quality standards". Enforces engineering, architecture, public API, and code quality standards from human reviewer feedback across A2UI pull requests. Use only while working in the a2ui project. Use when authoring, refactoring, addressing review feedback, or reviewing PR diffs. Don't use for release publishing or spec blueprint generation without code or PR changes.
 metadata:
   internal: true
 category: forks

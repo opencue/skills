@@ -2,7 +2,8 @@
 slug: muapi-product-video-ad-maker
 name: muapi-product-video-ad-maker
 version: "1.0.0"
-description: Use when the user wants a product video ad — creates a high-end cinematic advertisement starting from a simple product photo.
+description: >-
+  Use when user says "make a product video ad", "cinematic commercial", or "product advertisement". Creates high-end cinematic product video advertisements starting from simple product photos.
 acceptLicenseTerms: true
 category: media
 ---

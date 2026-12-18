@@ -1,10 +1,7 @@
 ---
 name: public-documentation
 description: >-
-  Use only while working in the a2ui project. Defines authoring, multi-version tabbing, multi-SDK code example,
-  diagram, and PR preview standards for the A2UI developer site (docs/site/). Progressively routes by page type
-  (guides, concepts, components/landing pages, and specifications/agent manifests) so agents load only the rules
-  relevant to their task.
+  Use when user says "write docs", "document an API", or "create guide". Define authoring standards for A2UI developer docs. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

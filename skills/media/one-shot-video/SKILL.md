@@ -2,7 +2,8 @@
 slug: muapi-one-shot-video
 name: muapi-one-shot-video
 version: "1.0.0"
-description: Use when the user wants a single continuous cinematic shot video — no cuts, one seamless flowing scene with dramatic lighting and motion.
+description: >-
+  Use when user says "one-shot video", "single continuous shot", or "no cuts cinematic scene". Creates a single continuous cinematic shot video with no cuts, one seamless flowing scene with dramatic lighting and motion.
 acceptLicenseTerms: true
 category: media
 ---

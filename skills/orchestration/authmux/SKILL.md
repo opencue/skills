@@ -1,6 +1,8 @@
 ---
 name: authmux
-description: Use when the user mentions "authmux", "agent-auth", account switching, multi-account management for Codex/Claude/Kiro, rotating between API accounts, or account health checks.
+description: >-
+  Use when user says "authmux", "agent-auth", or "switch accounts".
+  Manages named snapshots of auth.json for Codex/Claude/Kiro multi-account switching and health checks.
 category: orchestration
 ---
 

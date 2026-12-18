@@ -1,9 +1,9 @@
 ---
 name: solidcraft-commands
 description: >-
-  Use only while working in the solidcraft project. Use when adding or changing a SolidCraft command or any user-visible
-  behaviour, or when deciding which crate code belongs in. Covers CommandSpec, command ids, programmatic calls vs
-  dialogs, crate layering and the generated feature list.
+  Use when user says "add a SolidCraft command", "which crate does this belong in", or "add a CommandSpec". Covers
+  CommandSpec, command ids, programmatic calls versus dialogs, crate layering and the feature list. Use only while
+  working in the solidcraft project.
 category: forks
 ---
 

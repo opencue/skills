@@ -1,6 +1,9 @@
 ---
 name: writing-guidelines
-description: Review docs/prose for Writing Guidelines compliance. Use when asked to "review my docs", "check writing style", "audit prose", "review docs voice and tone", or "check this page against the writing handbook".
+description: >-
+  Use when user says "review my docs", "check writing style", or "audit prose".
+  Reviews documentation for compliance with Writing Guidelines. NOT for drafting
+  new content from scratch.
 metadata:
   author: vercel
   version: "1.0.0"

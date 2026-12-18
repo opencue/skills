@@ -1,7 +1,8 @@
 ---
 name: stitch-design-md
 description: >-
-  Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files
+  Use when user says "create DESIGN.md", "synthesize design system", or "analyze Stitch project". Analyzes Stitch
+  projects and synthesizes semantic design system into DESIGN.md files for prompting Stitch to generate aligned screens.
 category: forks
 ---
 

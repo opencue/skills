@@ -1,9 +1,9 @@
 ---
 name: solidcraft-sheetmetal
 description: >-
-  Use only while working in the solidcraft project. Use when building or changing a sheet metal part in SolidCraft
-  through its MCP server (flange, segments, hem, fold, unfold, flat pattern, DXF, bend table), or when a request
-  describes bends in words.
+  Use when user says "build sheet metal part", "create flange", or "unfold design". Builds or changes sheet metal
+  parts in SolidCraft through MCP server (flange, segments, hem, fold, flat pattern, DXF, bend table). Use only
+  while working in the solidcraft project.
 category: forks
 ---
 

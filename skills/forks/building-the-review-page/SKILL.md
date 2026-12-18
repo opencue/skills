@@ -1,11 +1,7 @@
 ---
 name: building-the-review-page
 description: >-
-  Use only while working in the ffmpeg-skill project. Build or change the standalone review page (scripts/_review.py,
-  `npx ffmpeg-skill review`) — the editor-style screen where a person looks at a render project and its result and
-  composes an instruction for their agent. Covers the fixed constraints (one offline HTML file, nothing executed,
-  no new dependency, not a contract tool), the 16:10 three-column layout, the numbering scheme every element carries
-  (S, C, T, A, M, R, P,
+  Use when user says "build review page", "review page UI", or "editor screen". Build standalone review page for ffmpeg-skill. Use only while working in the ffmpeg-skill project.
 category: forks
 ---
 

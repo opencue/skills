@@ -2,7 +2,11 @@
 slug: muapi-ai-fight-scene
 name: muapi-ai-fight-scene
 version: "1.0.0"
-description: Use when the user wants an action or fight scene video — composes a 16-cell storyboard image, then drives Seedance 2.0 image-to-video off it for high cut density across 16 distinct shots.
+description: >-
+  Use when user says "make a fight scene", "action sequence video", or "combat
+  choreography with storyboard". Generates cinematic fight videos by composing
+  a 16-cell storyboard image and driving Seedance 2.0 image-to-video for high cut
+  density. NOT for quick single-shot videos.
 acceptLicenseTerms: true
 category: media
 ---

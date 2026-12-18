@@ -1,10 +1,9 @@
 ---
 name: solidcraft-editing
 description: >-
-  Use only while working in the solidcraft project. Use when changing, fixing or extending an existing SolidCraft
-  design through its MCP server - a .sc file (or an older .solidcraft one) or the design open in the app. Typical
-  requests: resize it, move a cut, change a hole or standoff, add a fillet or chamfer, make a fixed value parametric,
-  or a feature shows an error after a change or after the app crashed.
+  Use when user says "resize this SolidCraft part", "add a fillet to the design", or "fix the feature error". Edits an
+  existing SolidCraft design (.sc file) through its parameters via the MCP server. Use only while working in the
+  solidcraft project.
 category: forks
 ---
 

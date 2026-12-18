@@ -1,6 +1,9 @@
 ---
 name: article-writer
-description: 'Use when user says "/article", "write me an article", "draft a long-form piece", "op-ed", "listicle", "blog post about X", or wants topic-agnostic long-form English or Hungarian content.'
+description: >-
+  Use when user says "write an article", "draft a long-form piece", or "blog post
+  about". Creates topic-agnostic long-form English or Hungarian content with
+  structured prespes and voice composition. NOT for short social posts.
 allowed-tools: Read, Write, Edit, Bash(Bash:*)
 category: content
 ---

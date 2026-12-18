@@ -1,6 +1,9 @@
 ---
 name: amazon-product-listing
-description: 'Use when user says "Amazon listing", "product images for Amazon", "A+ content", or "marketplace photos", or wants e-commerce product visuals — hero shots, lifestyle images, infographics, A+ content.'
+description: >-
+  Use when user says "Amazon listing", "product images for Amazon", or "A+ content".
+  Generates complete Amazon listing visuals including hero shots, lifestyle images,
+  infographics, and video. NOT for general product photography.
 tags: [video, ecommerce, amazon, product]
 category: video
 version: 1.0.0

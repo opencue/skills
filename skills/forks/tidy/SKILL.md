@@ -1,8 +1,10 @@
 ---
 name: tidy
 description: >-
-  Use only while working in the itsaplan project. Simplifies and refines code for clarity, consistency, and maintainability
-  while preserving all functionality. Focuses on recently modified code unless instructed otherwise.
+  Use when user says "tidy code", "refactor for clarity", or "simplify this".
+  Simplifies and refines code for clarity, consistency, and maintainability while
+  preserving functionality. Focuses on recently modified code. Use only while
+  working in the itsaplan project.
 category: forks
 ---
 

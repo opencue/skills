@@ -2,7 +2,10 @@
 slug: muapi-3d-logo-animation
 name: muapi-3d-logo-animation
 version: "1.0.0"
-description: Use when the user wants to turn a 2D logo into a premium 3D version and animate it with professional cinematic effects.
+description: >-
+  Use when user says "animate my logo", "make 3D logo", or "cinematic logo
+  reveal". Transforms 2D logo into premium 3D and animates with cinematic
+  effects.
 acceptLicenseTerms: true
 category: media
 ---

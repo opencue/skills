@@ -1,9 +1,9 @@
 ---
 name: solidcraft-layers
 description: >-
-  Use only while working in the solidcraft project. Use when deciding whether code goes in SolidCraft or in solidcore
-  (the vendored kernel in solidcore/), and in which solidcore crate: geometry, a modelling workflow, kernel work,
-  or a review comment about the layer split.
+  Use when user says "where does code go", "check layer split",
+  or "solidcore vs SolidCraft". Decides whether code belongs in SolidCraft or solidcore,
+  including which crate to use. Use only while working in the solidcraft project.
 category: forks
 ---
 

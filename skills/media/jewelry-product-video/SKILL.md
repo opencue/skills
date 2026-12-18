@@ -2,7 +2,8 @@
 slug: muapi-jewelry-product-video
 name: muapi-jewelry-product-video
 version: "1.0.0"
-description: Create a luxury jewelry advertisement with high-end commercial cinematography and detailed macro animation.
+description: >-
+  Use when user says "make a jewelry video", "luxury product ad", or "diamond macro". Creates luxury jewelry advertisements with high-end cinematography and detailed macro animations.
 acceptLicenseTerms: true
 ---
 

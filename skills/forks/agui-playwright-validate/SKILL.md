@@ -1,15 +1,11 @@
 ---
 name: agui-playwright-validate
 description: >-
-  Use only while working in the ag-ui project. Manually validate a running web app or docs site with the Playwright
-  MCP server — navigate pages, assert headings/text/status, check for console errors, hover/click to exercise interactions,
-  take screenshots for human review, and verify visual details such as an icon's color in light vs dark mode by
-  reading computed styles. USE FOR: "validate with Playwright", "open the browser and check", visually verifying
-  a UI or docs change, confirming a CSS/SVG/icon edit rendered, checking a page for console errors, comparing light/dark
-  mode appearance. DO NOT USE FOR: writing automated unit/E2E test files (dojo e2e lives in agui-dojo); docs-site
-  content/structure checks specific to the .NET SDK docs (use agui-dotnet-sdk-docs). INVOKES: browser_navigate,
-  browser_snapshot, browser_take_screenshot, browser_evaluate, browser_hover, browser_click, browser_console_messages
-  Playwright MCP tools.
+  Use when user says "validate with Playwright", "check page visually", or "verify UI changes". Manually validates
+  running web apps via Playwright MCP: navigate pages, assert headings/text, check console errors, exercise interactions,
+  take screenshots, and verify visual details like icon colors. DO NOT USE FOR: writing e2e tests (use agui-dojo).
+  INVOKES browser_navigate, browser_snapshot, browser_take_screenshot, browser_evaluate, browser_hover, browser_click,
+  browser_console_messages. Use only while working in the ag-ui project.
 category: forks
 ---
 

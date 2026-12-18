@@ -1,6 +1,9 @@
 ---
 name: strapi-deploy
-description: 'Use when deploying a Strapi v5 backend: Strapi Cloud via the CLI, or self-hosting with NODE_ENV=production build/start, pm2, env vars, and a production database.'
+description: >-
+  Use when user says "deploy Strapi", "Strapi Cloud deploy", or "self-host
+  Strapi". Deploys Strapi v5 backend to Strapi Cloud or self-hosted with pm2.
+  NOT for content modeling.
 tags: [strapi, deployment, strapi-cloud, self-host, pm2]
 ---
 

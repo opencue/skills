@@ -2,7 +2,8 @@
 slug: muapi-instagram-post
 name: muapi-instagram-post
 version: "1.0.0"
-description: Create a polished, on-brand Instagram post — square or portrait hero image with matching caption and hashtags.
+description: >-
+  Use when user says "make an instagram post", "IG feed image", or "social media caption". Creates polished Instagram posts with hero images, captions, and hashtags.
 acceptLicenseTerms: true
 ---
 

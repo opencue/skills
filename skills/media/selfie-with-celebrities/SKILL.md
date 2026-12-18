@@ -2,7 +2,8 @@
 slug: muapi-selfie-with-celebrities
 name: muapi-selfie-with-celebrities
 version: "1.0.0"
-description: Use when the user wants a selfie with a celebrity or movie actor — generates a realistic behind-the-scenes selfie, with an option to make a cinematic long-take video connecting multiple selfies.
+description: >-
+  Use when user says "selfie with actor", "movie star selfie", or "behind scenes photo". Generates realistic behind-the-scenes selfies with celebrities, with optional cinematic video connecting multiple selfies.
 acceptLicenseTerms: true
 category: media
 ---

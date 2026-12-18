@@ -2,7 +2,8 @@
 slug: muapi-amazon-product-listing
 name: muapi-amazon-product-listing
 version: "1.0.0"
-description: Use when the user wants a complete Amazon product listing image set — hero image, lifestyle shot, infographic with features, and comparison/detail closeups optimized for Amazon standards.
+description: >-
+  Use when user says "Amazon listing images", "Amazon product photo set", or "infographic for my listing". Produces a complete Amazon listing image set: hero image, lifestyle shot, features infographic, and comparison and detail closeups optimized for Amazon standards.
 acceptLicenseTerms: true
 category: media
 ---

@@ -1,15 +1,7 @@
 ---
 name: agui-dotnet-shared-state
 description: >-
-  Use only while working in the ag-ui project. Share structured, evolving state between an AG-UI agent and its client
-  with the AG-UI .NET SDK — the client seeds state on the request, the server reads it, mutates it, and streams
-  the updated state back as snapshots or deltas alongside the chat. USE FOR: sending initial/working state from
-  the client via ChatOptions.RawRepresentationFactory -> RunAgentInput.State; reading inbound state on the server
-  with ChatOptions.TryGetRunAgentInput and RunAgentInput.State; emitting a full state object as a StateSnapshotEvent
-  (or incremental JSON-Patch changes as a StateDeltaEvent) from a DelegatingChatClient via ChatResponseUpdate.RawRepresentation;
-  reading state back on the client from update.RawRepresentation as StateSnapshotEvent. DO NOT USE FOR: passing
-  one-off tool arguments (use agui-dotnet-server-tools); rendering UI components from tool calls (use agui-dotnet-generative-ui);
-  plain chat (use agui-dotnet-streaming-chat); approvals/interrupts, multimodal, or protobuf.
+  Use when user says "share state between client and agent", "sync structured state", "state snapshot event", or "client seeds state server reads". Shares evolving structured state between AG-UI agent and client via snapshots or JSON-Patch deltas. Use only while working in the ag-ui project. DO NOT USE FOR tool arguments, generative UI, plain chat, approvals, or protobuf.
 category: forks
 ---
 

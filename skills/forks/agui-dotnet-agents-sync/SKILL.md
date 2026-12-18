@@ -1,12 +1,7 @@
 ---
 name: agui-dotnet-agents-sync
 description: >-
-  Use only while working in the ag-ui project. Keep the AG-UI .NET SDK docs (sdks/dotnet/AGENTS.md and docs/architecture.md)
-  in sync with the real code tree after structural changes. USE FOR: "update AGENTS.md / docs/architecture.md",
-  "check the dotnet docs are current", verifying docs after a .NET SDK refactor (package rename, added/removed project,
-  changed endpoint pattern, new/renamed test project, sample step added, new convention). DO NOT USE FOR: writing
-  product code or tests (follow AGENTS.md itself), Python/TypeScript SDK docs, or generic markdown editing unrelated
-  to the dotnet SDK structure.
+  Use when user says "update agents.md", "check dotnet docs current", "sync architecture.md", or "verify docs after refactor". Reconciles AG-UI .NET SDK docs (AGENTS.md, architecture.md) against the live code tree after structural changes. Use only while working in the ag-ui project. DO NOT USE FOR writing product code, other SDK docs, or unrelated markdown editing.
 category: forks
 ---
 

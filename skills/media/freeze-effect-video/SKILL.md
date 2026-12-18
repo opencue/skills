@@ -2,7 +2,11 @@
 slug: muapi-freeze-effect-video
 name: muapi-freeze-effect-video
 version: "1.0.0"
-description: Use when the user wants a cinematic "freeze effect" video where time stops mid-scene, the subject walks through the frozen world, then time resumes with a snap.
+description: >-
+  Use when user says "freeze effect video", "time stop scene", or "bullet time
+  crowd". Generates a cinematic freeze effect where time stops mid-scene, the
+  subject walks through the frozen world, then time resumes with a snap. NOT for
+  standard video generation.
 acceptLicenseTerms: true
 category: media
 ---

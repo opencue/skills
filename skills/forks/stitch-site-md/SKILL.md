@@ -1,8 +1,7 @@
 ---
 name: stitch-site-md
 description: >-
-  Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the
-  Stitch Build Loop
+  Use when user says "create SITE.md", "project constitution", or "build loop memory". Synthesize project description into SITE.md for Stitch Build Loop.
 category: forks
 ---
 

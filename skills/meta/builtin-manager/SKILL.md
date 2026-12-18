@@ -1,11 +1,12 @@
 ---
 name: built-in-skill-manager
-description: "Manage built-in skills shared across cue profiles — promote, demote, list. Use when user says \"make X built-in\", \"add X to all profiles\", or \"what skills are built-in\"."
+description: >-
+  Use when user says "make built-in", "add to profiles", or "what's built-in".
+  Manage built-in skills shared across cue profiles — promote, demote, list.
 tags: [meta, builtin, optimization]
 category: meta
 version: 1.0.0
 requires_mcps: []
-name: built-in-skill-manager
 ---
 
 # Built-in Skill Manager

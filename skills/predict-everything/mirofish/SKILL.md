@@ -1,6 +1,7 @@
 ---
 name: mirofish
-description: Use when running multi-agent prediction or simulation — digital sandbox rehearsals, social-trend forecasting, swarm-intelligence experiments, "what if" scenarios. Pointer to upstream 666ghj/MiroFish.
+description: >-
+  Use when user says "simulate public opinion", "predict second-order effects", "run counterfactuals", or "explore what if scenarios". Multi-agent prediction and simulation engine for digital sandbox rehearsals, social-trend forecasting, and swarm-intelligence experiments using OASIS.
 allowed-tools: Bash(node:*), Bash(npm:*), Bash(uv:*), Bash(python:*), Bash(python3:*), Bash(docker:*), Bash(git:*)
 category: predict-everything
 ---

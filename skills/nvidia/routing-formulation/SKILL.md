@@ -1,7 +1,10 @@
 ---
 name: routing-formulation
 version: "26.08.00"
-description: Use when the user asks about vehicle routing (VRP, TSP, PDP) — problem types and data requirements. Domain concepts; no API or interface.
+description: >-
+  Use when user says "formulate a VRP", "explain TSP requirements", or "set
+  up PDP problem". Covers problem types and data requirements. Domain
+  concepts; no API or interface.
 category: nvidia
 ---
 

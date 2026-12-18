@@ -1,8 +1,9 @@
 ---
 name: copilot-kit-ag-ui-verify
 description: >-
-  Use only while working in the claude-quickstarts project. Build and drive the copilot-kit-ag-ui demo to verify
-  changes end-to-end.
+  Use when user says "verify copilot kit", "test AG-UI demo",
+  or "end-to-end verify changes". Build and drive the copilot-kit-ag-ui demo to verify
+  changes end-to-end. Use only while working in the claude-quickstarts project.
 category: forks
 ---
 

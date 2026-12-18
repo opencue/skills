@@ -1,9 +1,7 @@
 ---
 name: architecture-diagram
 description: >-
-  Use only while working in the agent-desktop project. Create or update architecture and flow diagrams for agent-desktop's
-  docs site in apps/docs. Use when a docs page needs a diagram of components, data flow, or a command pipeline,
-  or when an existing diagram in apps/docs/public/desktop/diagrams changes.
+  Use when user says "create architecture diagram", "draw design flow", or "update component diagram". Create or update diagrams for the agent-desktop docs. Use only while working in the agent-desktop project.
 metadata:
   internal: true
 category: forks

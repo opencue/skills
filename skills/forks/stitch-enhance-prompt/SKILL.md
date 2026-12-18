@@ -1,8 +1,9 @@
 ---
 name: stitch-enhance-prompt
 description: >-
-  Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords,
-  injects design system context, and structures output for better generation results.
+  Use when user says "enhance this prompt", "polish UI prompt", or "optimize for Stitch". Transforms vague UI ideas
+  into polished, Stitch-optimized prompts by adding specificity, UI/UX keywords, design system context, and
+  structured output.
 category: forks
 ---
 

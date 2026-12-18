@@ -3,8 +3,9 @@ name: egm-resolve
 license: Apache-2.0
 disable-model-invocation: true
 description: >-
-  The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated
-  fixes for PROPOSE FIX items via UI multiple-choice gates, and presents interactive negotiation/re-sync checkpoints.
+  Use when user says "resolve the goldfish reviews", "apply the proposed fixes", or "run Elephant resolution". Ingests
+  deficiency reports from Goldfish reviewers, applies PROPOSE FIX items through multiple-choice gates and runs re-sync
+  checkpoints.
 category: forks
 ---
 

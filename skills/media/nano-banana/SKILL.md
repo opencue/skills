@@ -1,7 +1,8 @@
 ---
 name: muapi-nano-banana
 version: 0.1.0
-description: Use when the user wants to generate high-fidelity images from structured creative briefs (Gemini 3 / Nano Banana style) via muapi.ai with logic-based prompting
+description: >-
+  Use when user says "make a nano-banana image", "reasoning prompt", or "logic-based art". Generates high-fidelity images from structured creative briefs using logic-based prompting with Gemini 3 style reasoning.
 category: media
 ---
 

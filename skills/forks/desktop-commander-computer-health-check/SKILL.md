@@ -3,14 +3,7 @@ name: desktop-commander-computer-health-check
 version: 0.1.0
 audience: agent
 description: >-
-  Run a comprehensive, read-only health check on the user's computer and return a scored chat summary with prioritized,
-  plain-English recommendations and safe cleanup suggestions. Use this whenever the user wants to check their computer's
-  health, speed it up, free up / reclaim disk space, find what's eating CPU / memory / storage, check battery health
-  and wear, audit login & startup items, see pending updates, or asks for a "tune-up", "checkup", "system report",
-  "health check", or "is my Mac/PC/laptop healthy". Trigger even on casual phrasing like "my laptop feels slow",
-  "why is my fan so loud", "my computer is laggy", "running out of space", or "clean up my machine". Works on macOS,
-  Windows, and Linux. This is a Desktop Commander skill: it relies on a real local shell (start_process / interact_with_process)
-  and is strictly read-only by default — it never needs sudo and only performs cleanups the user explicitly approves.
+  Use when user says "check my computer health", "tune up my laptop", or "system audit". Run read-only health check on macOS, Windows, Linux. Use when user feels slow, wants free space, or asks about battery.
 category: forks
 ---
 

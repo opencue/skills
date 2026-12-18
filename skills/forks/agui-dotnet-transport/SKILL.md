@@ -1,12 +1,7 @@
 ---
 name: agui-dotnet-transport
 description: >-
-  Use only while working in the ag-ui project. Add or modify a wire transport / event-stream encoding in the AG-UI
-  .NET SDK — the protobuf codec, the SSE format, content negotiation, the JsonElement-to-protobuf Value bridge,
-  or a brand new encoding — while preserving Native AOT compatibility and byte-level wire compatibility with @ag-ui/proto.
-  USE FOR: working on AGUI.Formatting / AGUI.Protobuf, IAGUIEventStreamFormatter, transport content negotiation,
-  the JsonElement-to-google.protobuf.Value bridge, SSE or protobuf framing, server formatter registration / AGUIResults.Events
-  negotiation. DO NOT USE FOR: adding a new wire event TYPE (use agui-dotnet-wire-types), writing tests (use agui-dotnet-integration-tests).
+  Use when user says "add transport", "wire protocol", or "event stream format". Add or modify wire transport in AG-UI .NET SDK. Use only while working in the ag-ui project. DO NOT USE FOR new event types or tests.
 category: forks
 ---
 

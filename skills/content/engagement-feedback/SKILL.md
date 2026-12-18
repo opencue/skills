@@ -1,6 +1,9 @@
 ---
 name: engagement-feedback
-description: 'Use when user says "/engagement-report", "which posts worked", or "what''s getting traction", or wants Postiz analytics cross-referenced with article voice, preset, and topic choices.'
+description: >-
+  Use when user says "which posts worked", "what's getting traction", or "engagement
+  report". Cross-references Postiz analytics with article voice, preset, and topic
+  choices to identify what's driving engagement. NOT for creating new content.
 allowed-tools: Bash(Bash:*), Read
 category: content
 ---

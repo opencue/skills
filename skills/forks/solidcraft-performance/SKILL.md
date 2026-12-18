@@ -1,9 +1,9 @@
 ---
 name: solidcraft-performance
 description: >-
-  Use only while working in the solidcraft project. Use when a SolidCraft change is slow, blocks the window, runs
-  long work, or must build for the browser. Covers keeping the window thread free, measuring a speed-up, the wasm
-  build and what may be JavaScript or Python.
+  Use when user says "SolidCraft is slow", "the window blocks", or "build for the browser". Covers keeping the window
+  thread free, measuring a speed-up, the wasm build and what may be JavaScript or Python. Use only while working in
+  the solidcraft project.
 category: forks
 ---
 

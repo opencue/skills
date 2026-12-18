@@ -2,7 +2,8 @@
 slug: muapi-music-video
 name: muapi-music-video
 version: "1.0.0"
-description: Use when the user wants a short music video from a song theme — generate N keyframes, animate each, and generate matching music.
+description: >-
+  Use when user says "make a music video", "song visualization", or "MV from lyrics". Creates short music videos by generating keyframes, animating each scene, and producing matching music tracks.
 acceptLicenseTerms: true
 category: media
 ---

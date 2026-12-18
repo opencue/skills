@@ -1,9 +1,9 @@
 ---
 name: solidcraft-tests
 description: >-
-  Use only while working in the solidcraft project. Use when writing, placing or running tests in SolidCraft: a
-  regression test for a bug, an engine test for a command, a UI scenario, a reference (oracle) test, goldens, or
-  when CI fails a test you did not touch.
+  Use when user says "run tests", "find test location", or "debug fail".
+  Writes, places, or runs tests in SolidCraft including regression, engine, UI scenarios,
+  and oracle tests. Use only while working in the solidcraft project.
 category: forks
 ---
 

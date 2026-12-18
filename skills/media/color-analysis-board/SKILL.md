@@ -2,7 +2,8 @@
 slug: muapi-color-analysis-board
 name: muapi-color-analysis-board
 version: "1.0.0"
-description: Turn a portrait photo into a high-end editorial "Color Analysis Board" in a luxury fashion-magazine style (Dior / Ralph Lauren aesthetic) — best colors, undertone, makeup guide, capsule wardrobe, hair & jewelry recommendations, all laid out on a clean beige/ivory grid.
+description: >-
+  Use when user says "analyze my colors", "color palette board", or "seasonal color". Turns portrait photos into luxury fashion-magazine style color analysis boards with best colors, undertone, makeup guide, and capsule wardrobe recommendations.
 acceptLicenseTerms: true
 ---
 

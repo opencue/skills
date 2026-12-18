@@ -1,12 +1,9 @@
 ---
 name: a2ui-migration
 description: >-
-  Use only while working in the a2ui project. Migrates an app, renderer, catalog or agent that uses A2UI (or a predecessor
-  such as Flutter `genui`) to a newer SDK or protocol version. Use when a task mentions migrating, upgrading, porting
-  or moving A2UI code between SDKs, packages or protocol versions (v0.8, v0.9, v0.9.1, v1.0), when a dependency
-  such as `genui`, `a2ui_core`, `@a2ui/web_core`, `a2ui-core` or an A2UI Swift package needs a major bump, or when
-  payloads or fixtures must change wire version. The skill first identifies the language, the source and the target,
-  then routes to a case-specific guide where one exists.
+  Use when user says "migrate my A2UI app", "upgrade to A2UI v0.9", or "move from genui". Migrates an app, renderer,
+  catalog or agent to a newer A2UI SDK or protocol version, then routes to a case guide. Use only while working in the
+  a2ui project.
 category: forks
 ---
 

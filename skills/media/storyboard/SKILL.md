@@ -2,7 +2,8 @@
 slug: muapi-storyboard
 name: muapi-storyboard
 version: "1.0.0"
-description: Use when the user wants to generate keyframes for a short story or scene sequence (image only, no video).
+description: >-
+  Use when user says "storyboard this scene", "keyframes for my story", or "scene sequence frames". Generates keyframes for a short story or scene sequence. Image only, NOT for video.
 acceptLicenseTerms: true
 category: media
 ---

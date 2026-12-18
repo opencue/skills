@@ -1,8 +1,9 @@
 ---
 name: a2ui-implement-new-sdks-for-client-language
 description: >-
-  Use only while working in the a2ui project. Step-by-step phased instructions for building new A2UI Core SDKs,
-  Framework Adapters, and Inference SDKs from scratch in any client language.
+  Use when user says "implement new SDK", "build A2UI Core SDK", or "create framework adapter". Provides phased
+  step-by-step instructions for building A2UI Core SDKs, Framework Adapters, and Inference SDKs in any language.
+  Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

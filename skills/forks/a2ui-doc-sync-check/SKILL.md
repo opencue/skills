@@ -1,8 +1,7 @@
 ---
 name: a2ui-doc-sync-check
 description: >-
-  Use only while working in the a2ui project. Auditing codebase implementations for synchronization drift with the
-  user documentation, readmes, and code comments.
+  Use when user says "audit docs sync", "check readme commands", "verify docstrings", or "code vs documentation drift". Audits codebase implementations for synchronization drift with user docs, READMEs, and inline comments; flags invalid commands, API mismatches, stale docstrings. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

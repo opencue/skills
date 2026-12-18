@@ -2,7 +2,8 @@
 slug: muapi-youtube-shorts
 name: muapi-youtube-shorts
 version: "2.0.0"
-description: Use when the user wants YouTube Shorts, TikTok, or Reels clips from a long video. Picks short-form defaults (9:16) and delegates highlight extraction and crop to muapi.ai's `/ai-clipping` endpoint.
+description: >-
+  Use when user says "make youtube shorts", "tiktok clips", or "instagram reels from video". Generates YouTube Shorts, TikTok, or Reels clips from long videos using optimal aspect ratios and AI highlight extraction.
 acceptLicenseTerms: true
 category: media
 ---

@@ -1,10 +1,9 @@
 ---
 name: a2ui-release-python
 description: >-
-  Use only while working in the a2ui project. Releases the Python SDKs (a2ui-core, a2ui-agent-sdk, a2ui-a2a, a2ui-adk)
-  to PyPI by running preflight checks, dispatching the release workflow as a dry run, confirming with the maintainer,
-  publishing, and following the changelog pull request through to merge. Use when asked to cut, publish, or release
-  a Python SDK version.
+  Use when user says "release Python SDK", "publish to PyPI", or "cut a release". Releases a2ui-core, a2ui-agent-sdk,
+  a2ui-a2a, a2ui-adk to PyPI with preflight checks, dry run, maintainer confirmation, and changelog merge.
+  Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

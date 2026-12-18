@@ -1,6 +1,8 @@
 ---
 name: prior-art
-description: Use when about to build a feature, before writing code. Searches open-source prior art so we don't reinvent what exists. Triggers on "before I build X", "is there an existing X", "find prior art".
+description: >-
+  Use when user says "before I build X", "find prior art", or "existing solution".
+  Searches open-source prior art to prevent reinventing solutions before code is written.
 allowed-tools: Bash(gh:*), Bash(opensrc:*), Bash(npm:*), Bash(rg:*), Bash(find:*), Read, Write, Glob, Grep
 category: tools
 tags: [tools, research, reuse, prior-art, dependencies]

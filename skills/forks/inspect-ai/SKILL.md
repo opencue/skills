@@ -1,8 +1,7 @@
 ---
 name: inspect-ai
 description: >-
-  Use only while working in the a2ui project. Useful when working with the Inspect AI evaluation framework (e.g.,
-  in the eval/ directory). Provides instructions on how to access Inspect AI documentation.
+  Use when user says "run Inspect AI", "evaluation framework", or "llm eval". Work with Inspect AI evaluation framework. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

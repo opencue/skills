@@ -1,9 +1,9 @@
 ---
 name: solidcraft-packaging
 description: >-
-  Use only while working in the solidcraft project. Use when preparing or shipping a SolidCraft release, changing
-  installers or packages (AppImage, MSI, dmg, Flatpak, Snap, WinGet, Nix, FreeBSD, web), release asset names, signing
-  or the Pages deployment.
+  Use when user says "ship a SolidCraft release", "build the AppImage", or "change the installer". Covers release
+  prep, installers and packages (AppImage, MSI, dmg, Flatpak, Snap, WinGet, Nix, web), asset names, signing and Pages.
+  Use only while working in the solidcraft project.
 category: forks
 ---
 

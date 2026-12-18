@@ -3,9 +3,8 @@ name: egm-drift-report
 license: Apache-2.0
 disable-model-invocation: true
 description: >-
-  Runs drift detection on all design documents to check for document and code consistency. Produces an actionable
-  report with differences. Use when the user asks to detect drift or check for consistency across all design documents
-  or READMEs in a directory.
+  Use when user says "detect drift", "check consistency", or "compare docs to code". Runs drift detection on design documents
+  to check for code consistency and produces an actionable report with differences.
 category: forks
 ---
 

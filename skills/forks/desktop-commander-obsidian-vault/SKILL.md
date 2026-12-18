@@ -3,13 +3,7 @@ name: desktop-commander-obsidian-vault
 version: 0.1.0
 audience: agent
 description: >-
-  Organize Obsidian vaults with MOCs, wikilinks, frontmatter/properties, dashboards, orphan-note checks, and cleanup
-  workflows. Use ONLY when the user explicitly refers to Obsidian — by naming "Obsidian", an Obsidian "vault", or
-  an Obsidian-specific feature such as wikilinks ("[[ ]]"), the Dataview or Bases plugins, or Obsidian Properties.
-  Within that Obsidian context it covers creating Maps of Content, adding/fixing wikilinks, finding orphan notes,
-  normalizing YAML frontmatter, generating Dataview/Bases dashboards, organizing folders, deduplicating or renaming
-  notes, and preparing the vault for AI use. Do NOT use this skill for generic note-taking, Markdown, or knowledge-base
-  requests that don't mention Obsidian.
+  Use when user says "organize obsidian vault", "create moc", "fix wikilinks", or "find orphan notes". Organizes Obsidian vaults: MOCs, wikilinks, frontmatter, dashboards, orphan checks, folder structure, dedup/renames, AI-ready vault prep. Use ONLY when user explicitly mentions Obsidian, vault, wikilinks, Dataview, Bases, or Obsidian Properties. DO NOT USE FOR generic note-taking or markdown requests without Obsidian context.
 category: forks
 ---
 

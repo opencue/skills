@@ -1,8 +1,7 @@
 ---
 name: a2ui-blueprint-maintenance
 description: >-
-  Use only while working in the a2ui project. Manage the evolution, merging, archiving, and cleanup of specifications
-  and blueprints across the workspace.
+  Use when user says "maintain blueprints", "archive spec", or "merge blueprint". Manage specifications and blueprints across workspace. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

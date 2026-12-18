@@ -1,6 +1,9 @@
 ---
 name: strapi-plugins
-description: 'Use when developing a Strapi v5 plugin: scaffolding with @strapi/sdk-plugin, the server + admin panel structure, registering it, and building/publishing.'
+description: >-
+  Use when user says "build a Strapi plugin", "scaffold a plugin", "add an admin panel",
+  or "publish a plugin to NPM". Generates Strapi v5 plugin packages with server
+  and admin panel code using the Plugin SDK, handles registration and publishing.
 tags: [strapi, plugins, sdk-plugin, backend, admin-panel]
 ---
 

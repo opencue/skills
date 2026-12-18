@@ -2,7 +2,8 @@
 slug: muapi-award-ceremony-video
 name: muapi-award-ceremony-video
 version: "1.0.0"
-description: Use when the user wants a 15-second cinematic awards-ceremony video where a host announces a winner, a spotlight finds them, they walk to the podium, and the LED display reveals their name.
+description: >-
+  Use when user says "make an award ceremony video", "oscars style", or "winner announcement". Generates 15-second cinematic awards show videos where a host announces a winner and the LED display reveals their name.
 acceptLicenseTerms: true
 category: media
 ---

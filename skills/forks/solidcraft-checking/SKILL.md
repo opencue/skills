@@ -1,10 +1,7 @@
 ---
 name: solidcraft-checking
 description: >-
-  Use only while working in the solidcraft project. Use alongside solidcraft-modeling and solidcraft-editing whenever
-  you build, change or port a SolidCraft design. Checks for errors SolidCraft does not report (parameter ranges,
-  every allowed value, exact STEP comparison), regression tests, designs kept in git, porting from build123d, CadQuery,
-  OpenSCAD or STEP.
+  Use when user says "check solidcraft design", "parameter ranges", "step comparison", or "regression test". Validates SolidCraft designs for unreported errors: parameter ranges, sketch DOF, exact STEP diff, regression tests, git-tracked designs, porting from CAD tools. Use only while working in the solidcraft project.
 category: forks
 ---
 

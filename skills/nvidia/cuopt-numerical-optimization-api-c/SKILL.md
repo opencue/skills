@@ -1,7 +1,8 @@
 ---
 name: cuopt-numerical-optimization-api-c
 version: "26.08.00"
-description: LP, MILP, and QP (beta) with cuOpt — C API only. Use when the user is embedding LP, MILP, or QP in C/C++.
+description: >-
+  Use when user says "solve LP in C with cuOpt", "MILP C API example", or "embed QP in C++". Shows how to solve LP, MILP and QP problems through the cuOpt C API. C API only. NOT for Python usage.
 category: nvidia
 ---
 

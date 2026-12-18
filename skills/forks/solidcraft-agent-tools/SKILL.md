@@ -1,8 +1,9 @@
 ---
 name: solidcraft-agent-tools
 description: >-
-  Use only while working in the solidcraft project. Use when running SolidCraft to see a change working, driving
-  it through the control channel or CLI, or adding or changing an MCP tool, control method or bundled agent skill.
+  Use when user says "test MCP tool", "drive SolidCraft control channel", or "verify change works". Runs SolidCraft
+  to verify changes working, drives via control channel or CLI, or adds/changes MCP tools, control methods, or agent
+  skills. Use only while working in the solidcraft project.
 category: forks
 ---
 

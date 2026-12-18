@@ -4,11 +4,9 @@ tags: macos-automation, accessibility, ax, tcc, ai-agent, gui-automation, cli
 requirements:
 - agent-desktop
 description: >-
-  macOS platform guide for the agent-desktop CLI. Use for desktop automation on macOS: granting Accessibility and
-  Screen Recording permission (TCC), what headed mode does on macOS (physical-first click, type and scroll), surfaces
-  (menu, menubar, sheet, popover, alert, dock, menu-bar-extras), menu bar apps and system panels with no window,
-  Notification Center, Chromium and Electron apps including launch --cdp, and fixing PERM_DENIED, empty accessibility
-  trees, ACTION_FAILED and APP_UNRESPONSIVE.
+  Use when user says "automate macOS app", "grant accessibility permission", or "fix PERM_DENIED". Guides macOS desktop
+  automation with agent-desktop CLI, covering TCC permissions, headed mode, surfaces, menu bar apps, and fixes for
+  PERM_DENIED, empty accessibility trees, ACTION_FAILED, and APP_UNRESPONSIVE.
 category: forks
 ---
 

@@ -1,7 +1,10 @@
 ---
 name: cuopt-developer
 version: "26.08.00"
-description: Use when the user wants to modify, build, test, debug, or contribute to NVIDIA cuOpt (C++/CUDA, Python, server, CI). For solver internals, PRs, DCO, and code conventions.
+description: >-
+  Use when user says "contribute to cuOpt", "build cuOpt from source", or
+  "debug solver internals". For solver internals, PRs, DCO, and code
+  conventions. NOT for using cuOpt in applications.
 category: nvidia
 ---
 # cuOpt Developer Skill

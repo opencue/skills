@@ -1,6 +1,8 @@
 ---
 name: worker
-description: "[OMX] Use when a Codex session runs as an OMX Team worker (tmux pane spawned by $team) and needs the worker protocol: ACK, mailbox, and task lifecycle."
+description: >-
+  Use when user says "manage team worker tasks", "worker protocol", or "team dispatch".
+  Orchestrates OMX Team worker lifecycle with ACK, mailbox, and task management via tmux.
 category: orchestration
 ---
 

@@ -1,8 +1,7 @@
 ---
 name: stitch-manage-design-system
 description: >-
-  Manage design systems in Stitch using MCP tools. Includes retrieval of assets, creating/updating design systems
-  in Stitch, and applying them to screens.
+  Use when user says "manage design system stitch", "create design system", "apply design system", or "upload design.md". Manages Stitch design systems via MCP: retrieve assets, create/update design systems from DESIGN.md, apply to screens, track metadata. Use only while working in the stitch-skills project.
 category: forks
 ---
 

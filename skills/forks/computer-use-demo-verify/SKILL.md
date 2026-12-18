@@ -1,8 +1,9 @@
 ---
 name: computer-use-demo-verify
 description: >-
-  Use only while working in the claude-quickstarts project. Build the computer-use-demo image and drive the Streamlit
-  UI headlessly to verify changes end-to-end.
+  Use when user says "verify computer-use demo", "test computer-use changes", or "run end-to-end verification". Builds
+  the computer-use-demo Docker image and drives the Streamlit UI headlessly with Playwright to verify changes.
+  Use only while working in the claude-quickstarts project.
 category: forks
 ---
 

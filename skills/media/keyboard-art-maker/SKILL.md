@@ -2,7 +2,8 @@
 slug: muapi-keyboard-art-maker
 name: muapi-keyboard-art-maker
 version: "1.0.0"
-description: Use when the user wants artistic top-down photos of keyboard keycaps arranged to spell out custom text messages.
+description: >-
+  Use when user says "make keyboard art", "keycap text", or "spell with keys". Generates artistic top-down photos of keyboard keycaps arranged to spell out custom text messages.
 acceptLicenseTerms: true
 category: media
 ---

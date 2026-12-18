@@ -1,15 +1,7 @@
 ---
 name: agui-dotnet-client-tools
 description: >-
-  Use only while working in the ag-ui project. Expose client-side (frontend) tools to an AG-UI agent with the AG-UI
-  .NET SDK — C# functions that run in the CLIENT app (read local state, GPS, UI, device APIs), where the client
-  executes the call and returns the result so the run continues. USE FOR: declaring an AIFunction in the client
-  and passing it via ChatOptions.Tools to AGUIChatClient; having the client execute a tool the model requested and
-  feed the result back automatically; understanding why no UseFunctionInvocation is needed on the client (AGUIChatClient
-  already invokes functions); what the server must do (UseFunctionInvocation + TerminateOnUnknownCalls) so it forwards
-  an unknown/client tool instead of erroring. DO NOT USE FOR: tools that run on the server/backend (use agui-dotnet-server-tools);
-  pausing for human approval/input before acting (interrupts / human-in-the-loop); plain chat (use agui-dotnet-streaming-chat);
-  shared state, generative UI, multimodal, or protobuf.
+  Use when user says "expose client tool", "frontend tool ag-ui", "client-side function", or "agui chat client tools". Exposes client-side functions to AG-UI agents via AIFunction in ChatOptions.Tools — client executes, returns result, run continues. Use only while working in the ag-ui project. DO NOT USE FOR server tools, interrupts, plain chat, shared state, or protobuf.
 category: forks
 ---
 

@@ -1,14 +1,7 @@
 ---
 name: agui-dotnet-troubleshoot
 description: >-
-  Use only while working in the ag-ui project. Diagnose and fix problems in an AG-UI .NET app built on the AG-UI
-  SDK — when streaming chat, tools, state, interrupts, or the transport misbehave. USE FOR: the agent forgetting
-  earlier turns / history truncated; update.ConversationId always null; state or lifecycle updates that never arrive;
-  a tool throwing at runtime or producing AOT/trim warnings; an unknown-tool error mid-run; 406 Not Acceptable from
-  the endpoint; an interrupt or approval that won't resume; and inspecting the raw AG-UI event stream (curl SSE
-  frames, RawEvent on ChatResponseUpdate.RawRepresentation) to see what's actually on the wire. DO NOT USE FOR:
-  first-time setup or the happy path (use agui-dotnet-streaming-chat); implementing a specific feature cleanly (use
-  the matching agui-dotnet-* skill).
+  Use when user says "ag-ui agent forgets history", "conversation id null", "state updates missing", or "tool throws AOT warning". Diagnoses and fixes AG-UI .NET SDK issues across streaming, tools, state, interrupts, and transport. Use only while working in the ag-ui project. DO NOT USE FOR first-time setup or implementing features cleanly.
 category: forks
 ---
 

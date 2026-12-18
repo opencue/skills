@@ -1,8 +1,9 @@
 ---
 name: a2ui-add-eval-datapoint
 description: >-
-  Use only while working in the a2ui project. Step-by-step workflow for adding and verifying new evaluation data
-  points in the A2UI evaluation suite, by importing a real trace or authoring a sample by hand.
+  Use when user says "add an eval datapoint", "import a trace into the eval suite", or "author an eval sample". Walks
+  through adding and verifying new A2UI evaluation data points from a real trace or by hand. Use only while working in
+  the a2ui project.
 metadata:
   internal: true
 category: forks

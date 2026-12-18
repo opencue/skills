@@ -1,11 +1,12 @@
 ---
 name: smithery-mcp-marketplace
-description: "smithery CLI and cue marketplace commands to find, install, and manage MCP servers from the Smithery registry. Use when user says \"find an MCP on smithery\" or \"install smithery MCP\"."
+description: >-
+  Use when user says "find an MCP on smithery" or "install smithery MCP".
+  smithery CLI and cue marketplace commands to find, install, and manage MCP servers from the Smithery registry.
 tags: [meta, smithery, mcps, marketplace]
 category: meta
 version: 1.0.0
 requires_mcps: []
-name: smithery-mcp-marketplace
 ---
 
 # Smithery, MCP Marketplace

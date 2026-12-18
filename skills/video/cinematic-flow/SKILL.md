@@ -1,6 +1,9 @@
 ---
 name: cinematic-flow
-description: 'Use when user says "cinematic video", "film this", "short film", "commercial", "movie quality", or "cinema studio", or wants professional film-grade output via Higgsfield Cinema Studio.'
+description: >-
+  Use when user says "cinematic video", "short film", or "commercial". Generates
+  professional cinematic video using Higgsfield Cinema Studio 3.5 with MCSLA
+  formulas, Soul ID consistency, and production-quality settings.
 tags: [video, cinematic, film, production]
 category: video
 version: 1.0.0

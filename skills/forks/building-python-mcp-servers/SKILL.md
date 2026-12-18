@@ -1,10 +1,7 @@
 ---
 name: building-python-mcp-servers
 description: >-
-  Use only while working in the ffmpeg-skill project. Builds robust Python MCP (Model Context Protocol) servers
-  with FastMCP — tool design, error contracts, event-loop-safe blocking work, subprocess/CLI wrapping, single-file
-  vs packaged distribution, global-state-free testing, and prompt-injection awareness. Use when writing an MCP server,
-  exposing a tool or CLI to an LLM client, debugging tool registration/packaging, or testing MCP tools.
+  Use when user says "build mcp server", "fastmcp tool design", "error contract", or "subprocess wrapping". Builds robust Python MCP servers with FastMCP: tool design, error contracts, async blocking work, CLI wrapping, distribution, testing, prompt-injection safety. Use only while working in the ffmpeg-skill project.
 category: forks
 ---
 

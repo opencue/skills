@@ -1,8 +1,9 @@
 ---
 name: a2ui-blueprint-navigator
 description: >-
-  Use only while working in the a2ui project. Analytical navigation of A2UI Spec-Driven Development module and codebase
-  blueprints.
+  Use when user says "find the module blueprint", "check blueprint commit hash", or "map the spec to directories".
+  Navigates A2UI spec-driven blueprints and maps language-agnostic specs to directories in the monorepo. Use only
+  while working in the a2ui project.
 metadata:
   internal: true
 category: forks

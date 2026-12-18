@@ -1,10 +1,9 @@
 ---
 name: pr-impact-opportunities
-description: >
-  Use with a PR diff or a GitGuardex impact review to suggest at most two
-  evidence-backed feature follow-ups that materially improve a benefit or
-  reduce a serious risk. NOT for rescoring the current PR or generic
-  improvement lists.
+description: >-
+  Use when user says "suggest PR follow-ups", "impact opportunities", or "feature
+  next steps". Suggests evidence-backed feature follow-ups that improve benefits or
+  reduce serious risks. NOT for rescoring the current PR or generic improvement lists.
 category: github
 ---
 

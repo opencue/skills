@@ -2,7 +2,8 @@
 slug: muapi-product-campaign
 name: muapi-product-campaign
 version: "1.0.0"
-description: Generate a full multi-channel product campaign — hero visuals, social media assets, short ad video, and platform-specific crops for an end-to-end launch campaign.
+description: >-
+  Use when user says "full product campaign", "launch campaign visuals", or "campaign assets for this product". Generates a full multi-channel product campaign: hero visuals, social media assets, a short ad video, and platform-specific crops for an end-to-end launch.
 acceptLicenseTerms: true
 ---
 

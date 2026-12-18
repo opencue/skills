@@ -1,7 +1,8 @@
 ---
 name: cuopt-routing-api-python
 version: "26.08.00"
-description: Vehicle routing (VRP, TSP, PDP) with cuOpt — Python API only. Use when the user is building or solving routing in Python.
+description: >-
+  Use when user says "solve routing problems", "optimize vehicle routes", or "solve VRP with Python". Solves vehicle routing (VRP, TSP, PDP) with the cuOpt Python API.
 category: nvidia
 ---
 
