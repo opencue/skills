@@ -1,9 +1,9 @@
 ---
 name: solidcraft-ground-rules
 description: >-
-  Use only while working in the solidcraft project. Use before adding any dependency, icon, image, font, test reference
-  data or product wording to SolidCraft, or when unsure whether something may be copied, read or named. Covers independence
-  from other CAD products, GPL code, asset attribution and the product name.
+  Use when user says "can I add this dependency", "is this icon allowed", or "can we copy this code". Applies
+  SolidCraft rules on independence from other CAD products, GPL code, asset attribution and the product name. Use only
+  while working in the solidcraft project.
 category: forks
 ---
 

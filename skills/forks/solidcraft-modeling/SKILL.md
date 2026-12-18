@@ -1,9 +1,7 @@
 ---
 name: solidcraft-modeling
 description: >-
-  Use only while working in the solidcraft project. Use when building a new part, enclosure, bracket, plate, flange
-  or any other 3D solid in SolidCraft through its MCP server (tools such as batch, execute, measure, screenshot),
-  or when a SolidCraft session is using many tool calls or tokens.
+  Use when user says "build 3d solid", "solidcraft modeling", "new part enclosure bracket", or "mcp batch execute measure". Guides building 3D solids in SolidCraft via MCP: plan parameters, build in staged batches, verify with measure, export STEP/3MF/STL/URDF. Use only while working in the solidcraft project.
 category: forks
 ---
 

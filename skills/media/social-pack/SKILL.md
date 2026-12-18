@@ -2,7 +2,8 @@
 slug: muapi-social-pack
 name: muapi-social-pack
 version: "1.0.0"
-description: Use when the user wants to re-render a hero image into Instagram, TikTok, YouTube-shorts and Twitter/X aspect ratios.
+description: >-
+  Use when user says "make a social pack", "resize for instagram", or "cross post image". Re-renders hero images into multiple social media aspect ratios for Instagram, TikTok, YouTube Shorts, and Twitter/X.
 acceptLicenseTerms: true
 category: media
 ---

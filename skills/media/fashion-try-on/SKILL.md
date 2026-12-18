@@ -2,7 +2,11 @@
 slug: muapi-fashion-try-on
 name: muapi-fashion-try-on
 version: "1.0.0"
-description: Use when the user wants to virtually try on different outfits by combining a person's photo and a clothing item, then optionally generate a professional fashion model video.
+description: >-
+  Use when user says "try on this outfit", "virtual fitting room", or "fashion
+  preview". Virtually tries on clothes by combining a person's photo with a
+  clothing item, then optionally generates a professional fashion model video.
+  NOT for quick image edits.
 acceptLicenseTerms: true
 category: media
 ---

@@ -1,6 +1,9 @@
 ---
 name: ugc-flow
-description: 'Use when user says "make a UGC video", "talking head ad", "create testimonial video", or "UGC creator content", or wants authentic-looking user-generated content for ads or social media.'
+description: >-
+  Use when user says "make a UGC video", "talking head ad", or "testimonial video".
+  Generates authentic UGC talking-head videos with script, character setup, and
+  delivery for social media. NOT for polished corporate videos.
 tags: [video, ugc, marketing, ads]
 category: video
 version: 1.0.0

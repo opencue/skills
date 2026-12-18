@@ -1,6 +1,9 @@
 ---
 name: podcast-flow
-description: 'Use when user says "podcast video", "interview format", "long-form video", or "conversation video", or wants multi-speaker dialogue content — talking heads, split screen, dynamic cuts.'
+description: >-
+  Use when user says "podcast video", "interview format", or "conversation video".
+  Generates multi-speaker dialogue content with talking heads, split screens, and
+  dynamic cuts suitable for long-form formats. NOT for solo monologue videos.
 tags: [video, podcast, long-form, interview]
 category: video
 version: 1.0.0

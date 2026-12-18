@@ -2,7 +2,10 @@
 slug: muapi-storyboard-to-cooking-video
 name: muapi-storyboard-to-cooking-video
 version: "1.0.0"
-description: Use when the user wants a cooking tutorial video from one photo of a person — builds a reference sheet, then animates a 15-second cinematic cooking sequence with audio in one continuous shot.
+description: >-
+  Use when user says "make cooking video from photo", "cooking tutorial
+  video", or "storyboard to video". Builds reference sheet then animates
+  15-second cinematic cooking sequence with audio.
 acceptLicenseTerms: true
 category: media
 ---

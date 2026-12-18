@@ -1,12 +1,9 @@
 ---
 name: agui-dotnet-cross-language-tests
 description: >-
-  Use only while working in the ag-ui project. Author cross-language interop tests that verify the AG-UI .NET SDK
-  is wire-compatible with the TypeScript SDK — a Vitest TS client driving a C# CrossLanguage.TestServer over HTTP,
-  both directions, including protobuf byte-parity against @ag-ui/proto. USE FOR: adding or modifying cross-language
-  interop coverage, CrossLanguage.TestServer routes, the CrossLanguage.Vitest suite, protobuf wire parity tests,
-  TS-client-to-C#-server or C#-client-to-TS-server scenarios. DO NOT USE FOR: .NET-only unit tests (use agui-dotnet-unit-tests),
-  ASP.NET Core hosting integration tests (use agui-dotnet-integration-tests).
+  Use when user says "add a cross-language test", "test .NET against the TS client", or "check protobuf byte parity".
+  Authors interop tests proving the AG-UI .NET SDK is wire-compatible with the TypeScript SDK using Vitest. Use only
+  while working in the ag-ui project. NOT for .NET-only unit or hosting tests.
 category: forks
 ---
 

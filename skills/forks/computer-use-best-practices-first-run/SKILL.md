@@ -1,8 +1,9 @@
 ---
 name: computer-use-best-practices-first-run
 description: >-
-  Use only while working in the claude-quickstarts project. Guide a new user through their first computer-use agent
-  run (env check, safe browser-only task, then open the trajectory viewer).
+  Use when user says "first run of computer use", "get me started with the demo", or "show me the trajectory viewer".
+  Guides a new user through env check, a safe browser-only task, then the trajectory viewer. Use only while working in
+  the claude-quickstarts project.
 category: forks
 ---
 

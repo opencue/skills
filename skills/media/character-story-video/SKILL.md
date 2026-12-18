@@ -2,7 +2,8 @@
 slug: muapi-character-story-video
 name: muapi-character-story-video
 version: "1.0.0"
-description: Use when the user wants a multi-part animated story video — first establish a consistent character, then generate sequential scenes and animate them.
+description: >-
+  Use when user says "make a story video", "animated character", or "sequel animation". Creates multi-part animated story videos by establishing characters and generating sequential scenes with animation.
 acceptLicenseTerms: true
 category: media
 ---

@@ -1,9 +1,7 @@
 ---
 name: ag-ui-a2ui-integration
 description: >-
-  Use when adding A2UI rendering to any AG-UI-supported framework or custom AG-UI application, scaffolding an AG-UI
-  app that should render A2UI, adapting an AG-UI integration to emit A2UI surfaces, or wiring the AG-UI A2UI middleware/toolkit
-  with a compatible renderer.
+  Use when user says "add A2UI rendering", "connect A2UI", or "wire A2UI middleware". Add A2UI rendering to AG-UI apps. Use when adding A2UI to AG-UI app, scaffolding AG-UI with A2UI, or wiring middleware.
 version: 1.1.1
 category: forks
 ---

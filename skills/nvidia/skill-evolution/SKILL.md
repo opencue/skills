@@ -1,7 +1,8 @@
 ---
 name: skill-evolution
 version: "26.08.00"
-description: Use when you have solved a non-trivial problem; detect generalizable learnings and propose skill updates so future interactions benefit automatically. Always active — applies to every interaction.
+description: >-
+  Use when user says "propose a skill update", "capture this learning", or "improve the skills". Detects generalizable learnings from solved non-trivial problems and proposes skill updates so future interactions benefit automatically. Always active and applies to every interaction.
 category: nvidia
 ---
 

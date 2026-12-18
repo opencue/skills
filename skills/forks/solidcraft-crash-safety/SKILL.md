@@ -1,9 +1,10 @@
 ---
 name: solidcraft-crash-safety
 description: >-
-  Use only while working in the solidcraft project. Use when writing or reviewing non-test Rust in SolidCraft, handling
-  design files, command parameters or control-channel input, calling the kernel, or investigating a crash report.
-  A crash loses someone's work, so this outranks feature work.
+  Use when user says "investigate a crash", "check crash safety", or "debug solidcraft crash".
+  Writes or reviews non-test Rust in solidcraft project, handles design files and command
+  parameters. A crash loses work so this outranks feature work. Use only while working
+  in the solidcraft project.
 category: forks
 ---
 

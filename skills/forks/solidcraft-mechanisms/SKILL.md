@@ -1,11 +1,9 @@
 ---
 name: solidcraft-mechanisms
 description: >-
-  Use only while working in the solidcraft project. Use when building, driving or animating an assembly or mechanism
-  in SolidCraft through its MCP server - components, grounding, joints and joint origins, rigid groups, motion links,
-  closed loops such as an actuator on a hinged panel or a linkage, contact sets, motion studies, degrees of freedom
-  - or when a drive moves nothing, stops early or a part jumps when it is joined. To model the parts themselves,
-  use solidcraft-modeling.
+  Use when user says "build mechanism", "animate assembly", or "drive joints". Builds, drives and animates assemblies
+  and mechanisms in SolidCraft via MCP server (components, joints, grounding, motion links, closed loops, contact
+  sets, motion studies). To model parts, use solidcraft-modeling. Use only while working in the solidcraft project.
 category: forks
 ---
 

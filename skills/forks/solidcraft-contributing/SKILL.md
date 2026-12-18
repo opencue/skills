@@ -1,8 +1,9 @@
 ---
 name: solidcraft-contributing
 description: >-
-  Use only while working in the solidcraft project. Use when someone wants to contribute code or documentation to
-  SolidCraft, from setting up a fork and choosing an issue through submitting a pull request and responding to review.
+  Use when user says "contribute to SolidCraft", "submit a PR", or "fix a bug". Guides
+  fork setup, issue selection, PR preparation, and code review processes. Use only
+  while working in the solidcraft project.
 category: forks
 ---
 

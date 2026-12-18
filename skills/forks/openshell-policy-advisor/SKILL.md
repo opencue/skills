@@ -1,8 +1,9 @@
 ---
 name: openshell-policy-advisor
 description: >-
-  Use only while working in the claude-quickstarts project. Use when an OpenShell sandbox returns policy_denied,
-  mentions policy.local, or needs a narrow network policy proposal.
+  Use when user says "sandbox returned policy_denied", "allow this domain in the sandbox", or "propose a network
+  policy". Reads the OpenShell policy, submits the narrowest proposal to policy.local and retries after approval. Use
+  only while working in the claude-quickstarts project.
 category: forks
 ---
 

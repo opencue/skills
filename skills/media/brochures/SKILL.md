@@ -2,7 +2,8 @@
 slug: muapi-brochures
 name: muapi-brochures
 version: "1.0.0"
-description: Use when the user wants a professional multi-page brochure design — cover, inner spread, and back cover — for business, real estate, events, or product launches.
+description: >-
+  Use when user says "make a brochure", "marketing flyer", or "tri-fold design". Creates professional multi-page brochure designs with cover, inner spread, and back cover for business, real estate, events, or product launches.
 acceptLicenseTerms: true
 category: media
 ---

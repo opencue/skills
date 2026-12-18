@@ -1,8 +1,9 @@
 ---
 name: envoult
 description: >-
-  Use for envoult or envoultd, managing environment secrets in an age-encrypted
-  vault, rotating a secret, or comparing masked vault metadata with a Coolify app.
+  Use when user says "manage secrets", "rotate a secret", or "sync env to Coolify".
+  Manage environment secrets in an age-encrypted vault, rotate secrets, or compare
+  masked vault metadata with a Coolify app.
 ---
 
 # envoult

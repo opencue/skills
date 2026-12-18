@@ -1,7 +1,10 @@
 ---
 name: cuopt-server-common
 version: "26.08.00"
-description: Use when the user asks about the cuOpt REST server — what it does and how requests flow. Domain concepts; no deploy or client code.
+description: >-
+  Use when user says "how does cuOpt server work", "explain REST API flow",
+  or "what problem types does cuOpt support". Covers domain concepts; no
+  deploy or client code.
 category: nvidia
 ---
 

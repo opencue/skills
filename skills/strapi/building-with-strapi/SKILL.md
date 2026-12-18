@@ -1,6 +1,9 @@
 ---
 name: building-with-strapi
-description: 'Use when building a Strapi v5 backend: project structure, content-types, components, dynamic zones, the Content-Type Builder, and Document Service queries in custom code.'
+description: >-
+  Use when user says "build content types in Strapi", "Strapi document service", or
+  "custom Strapi backend". Models content and customizes Strapi v5 backend with
+  content-types, components, and Document Service. NOT for deployment.
 tags: [strapi, cms, content-types, document-service, backend]
 ---
 

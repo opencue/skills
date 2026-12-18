@@ -2,7 +2,8 @@
 slug: muapi-ai-clipping
 name: muapi-ai-clipping
 version: "1.0.0"
-description: Use when the user wants to turn a long video into N viral-ready vertical short clips with one API call. Wraps muapi.ai's `/ai-clipping` for transcription, highlight ranking, and face-tracking crop.
+description: >-
+  Use when user says "clip this video", "make shorts from my podcast", or "turn this into vertical clips". Turns long videos into ranked viral-ready vertical clips with transcription, highlight ranking, and AI cropping.
 acceptLicenseTerms: true
 category: media
 ---

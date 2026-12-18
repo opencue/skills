@@ -1,8 +1,8 @@
 ---
 name: a2ui-create-feature-blueprint
 description: >-
-  Use only while working in the a2ui project. Provides instructions on how to create a new language-agnostic A2UI
-  Feature Blueprint, ensuring consistency and ease of cross-language implementation.
+  Use when user says "create a feature blueprint", "design a new A2UI feature", or "write a blueprint". Provides
+  step-by-step instructions for creating language-agnostic A2UI Feature Blueprints. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

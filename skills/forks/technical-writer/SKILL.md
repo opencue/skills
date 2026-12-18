@@ -1,10 +1,10 @@
 ---
 name: technical-writer
 description: >-
-  Use only while working in the agent-desktop project. Write, review, and edit agent-desktop documentation, including
-  the docs site in apps/docs served at agent-browser.dev/desktop, READMEs, the agent skills in skills/, changelog
-  entries, commit messages, PR descriptions, and issues. Use for getting-started guides, command references, conceptual
-  explanations, integration guides, troubleshooting, and code examples.
+  Use when user says "write docs", "document this feature", or "edit the README".
+  Write, review, and edit technical documentation including docs sites, READMEs,
+  changelogs, and PR descriptions. Use for guides, references, and troubleshooting.
+  Use only while working in the agent-desktop project.
 metadata:
   version: '1.3'
   internal: true

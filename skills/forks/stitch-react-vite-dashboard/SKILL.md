@@ -1,8 +1,7 @@
 ---
 name: stitch-react-vite-dashboard
 description: >-
-  Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md,
-  and Web3-ready patterns (ethers/viem).
+  Use when user says "stitch to react", "vite dashboard", "tanstack query", or "design.md tokens". Converts Stitch designs to production React+Vite dashboards with TanStack Query, DESIGN.md token mapping, Web3 patterns (viem/ethers). Use only while working in the stitch-skills project.
 category: forks
 ---
 

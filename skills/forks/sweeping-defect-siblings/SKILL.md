@@ -1,12 +1,9 @@
 ---
 name: sweeping-defect-siblings
 description: >-
-  Use only while working in the ffmpeg-skill project. Turn one reported defect in ffmpeg-skill into the full list
-  of places the same thing happens — naming the defect's class (an input property, a shared step, a convention that
-  differs between two code paths, an FFmpeg-version behaviour), sweeping every tool with tests/sweep.py and a path-parity
-  probe, separating decided refusals from real siblings, and landing the fix with one regression test per class
-  rather than per report. Use whenever an issue or PR comment reports a bug in this repository, before writing the
-  fix, and again when triaging an external review or audit.
+  Use when user says "sweep defect siblings", "find related bugs", or "check for similar issues". Turns one reported
+  defect into a full list of sibling occurrences by class, sweeping tools with tests/sweep.py and separating real
+  siblings from decided refusals. Use only while working in the ffmpeg-skill project.
 category: forks
 ---
 

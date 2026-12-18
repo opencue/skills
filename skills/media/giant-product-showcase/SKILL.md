@@ -2,7 +2,8 @@
 slug: muapi-giant-product-showcase
 name: muapi-giant-product-showcase
 version: "1.0.0"
-description: Use when the user wants a dramatic "Giant Product" visual where a regular item appears as a massive, building-sized object next to a person, then optionally animate the scene.
+description: >-
+  Use when user says "make a giant product", "scale comparison", or "massive object". Creates dramatic giant product visuals where regular items appear building-sized next to people, with optional animation.
 acceptLicenseTerms: true
 category: media
 ---

@@ -4,11 +4,7 @@ tags: windows-automation, accessibility, uia, ai-agent, gui-automation, cli
 requirements:
 - agent-desktop
 description: >-
-  Windows platform guide for the agent-desktop CLI. Lists per command group what works on Windows and what refuses,
-  the first-contact gotchas (PowerShell ref quoting, minimized windows, headed-only input), and where to find shell
-  surfaces, notifications, the cursor overlay, UIPI elevation, Chromium/Electron settle behavior and troubleshooting.
-  Triggers on: "windows desktop automation", "UIA tree", "automate Windows app", "agent-desktop on Windows", "elevated
-  window input blocked", "E_ACCESSDENIED", or any Windows GUI interaction task.
+  Use when user says "automate windows desktop", "uia tree", "elevated window blocked", or "e_accessdenied". Documents Windows-specific behavior for agent-desktop CLI: UIA automation, PowerShell quoting, minimized windows, headed input, shell surfaces, UIPI elevation, Chromium settle. Use only while working in the agent-desktop project.
 category: forks
 ---
 

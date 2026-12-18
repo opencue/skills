@@ -2,7 +2,8 @@
 slug: muapi-logo-branding
 name: muapi-logo-branding
 version: "1.0.0"
-description: Design a professional logo with full branding package — primary logo, variations (dark/light/icon-only), color palette, and real-world application mockups.
+description: >-
+  Use when user says "design a brand identity", "logo with branding package", or "logo variations and palette". Designs a professional logo with a full branding package: primary logo, dark, light and icon-only variations, color palette, and real-world application mockups.
 acceptLicenseTerms: true
 ---
 

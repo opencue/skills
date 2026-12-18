@@ -1,13 +1,9 @@
 ---
 name: a2ui
 description: >-
-  Build agent-generated / AI-generated UI with A2UI (Agent-to-User Interface), the open protocol where an agent
-  streams layout data and the app renders it with its own native components (React, Angular, Lit, Flutter, SwiftUI,
-  Jetpack Compose). Use when developers want an AI, LLM or agent to generate or update UI at runtime ("generative
-  UI", "GenUI", "agent-generated UI", "AI renders widgets/forms/cards", "server-driven UI from an LLM"), especially
-  on Flutter, Angular, native mobile, more than one platform, or when a remote or third-party agent must not send
-  executable code. Triggers on: "A2UI", "generative UI", "GenUI", "Flutter GenUI", "genui", "agent UI", "AI-generated
-  UI", "dynamic UI from LLM".
+  Use when user says "build generative UI", "use A2UI", or "agent-generated UI". Builds agent-generated UI with
+  A2UI protocol where agents stream layout data and apps render with native components across Flutter, Angular,
+  React, SwiftUI, and more. Use for multi-platform or remote-agent scenarios where code must not be shipped.
 category: forks
 ---
 

@@ -1,8 +1,8 @@
 ---
 name: a2ui-test-quality-check
 description: >-
-  Use only while working in the a2ui project. Auditing test suites for assertion utility, boundary cases coverage,
-  and verification strength.
+  Use when user says "audit test quality", "check test assertions", or "review test coverage". Audits test suites
+  for assertion quality, boundary case coverage, and verification strength. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

@@ -1,8 +1,9 @@
 ---
 name: a2ui-implement-feature-from-blueprint
 description: >-
-  Use only while working in the a2ui project. Provides instructions on implementing feature specs or module blueprint
-  commit diffs in a specific codebase.
+  Use when user says "implement this blueprint", "build the feature from the spec", or "apply the blueprint commit
+  diff". Gives steps to implement feature specs or module blueprint diffs in a codebase and update compliance commit
+  hashes. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

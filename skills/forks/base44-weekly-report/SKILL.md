@@ -1,6 +1,8 @@
 ---
 name: base44-weekly-report
-description: Use when asked for a weekly Base44 task report with completed and carried-over counts by assignee.
+description: >-
+  Use when user says "weekly Base44 report", "task report", or "Base44 summary".
+  Generates weekly Base44 task reports with completed and carried-over counts by assignee.
 category: forks
 tags: [base44, task-reporting]
 ---

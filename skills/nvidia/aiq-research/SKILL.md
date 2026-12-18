@@ -1,12 +1,15 @@
 ---
 name: ai-q-deep-research
-description: "Use when user says \"deep research this\", \"synthesize findings from our docs\", \"produce a cited memo\", or \"multi-source research\". Routes it through the NVIDIA AI-Q server for cited reports."
+description: >-
+  Use when user says "deep research this", "synthesize findings from our docs",
+  "produce a cited memo", or "multi-source research". Routes it through the
+  NVIDIA AI-Q server for cited reports. Use only while working in the aiq
+  project.
 tags: [research, nvidia, aiq, deep-research, enterprise]
 category: nvidia
 version: 2.0.0
 requires_mcps: []
 allowed-tools: Bash(python3:*)
-name: ai-q-deep-research
 ---
 
 # AI-Q Deep Research

@@ -1,9 +1,7 @@
 ---
 name: desktop-commander-overview
 description: >-
-  Use for Desktop Commander MCP capabilities — persistent shells and REPLs, long-running processes, filesystem beyond
-  the workspace, structured files (.xlsx, .docx, .pdf, images) and large local data files such as CSVs, ripgrep
-  search at scale, SSH, or cross-turn state.
+  Use when user says "run local shell", "search files recursively", or "SSH to server". Desktop Commander MCP overview: persistent shells, filesystem beyond workspace, structured files, ripgrep search, SSH.
 version: 0.1.0
 audience: agent
 category: forks

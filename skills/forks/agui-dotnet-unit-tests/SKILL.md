@@ -1,13 +1,10 @@
 ---
 name: agui-dotnet-unit-tests
 description: >-
-  Use only while working in the ag-ui project. Author unit tests for the AG-UI .NET SDK (the *.UnitTests projects),
-  following the SDK's serialization and compatibility conventions. USE FOR: adding unit-test coverage for a new
-  type/method in AGUI.Abstractions/Formatting/Protobuf/Client/Server, event serialization round-trips, JsonDocument
-  property-name assertions, backward-compatibility fixtures against TypeScript JSON, protobuf codec round-trips,
-  client builder/handler tests, server ChatResponseUpdate conversion tests, SSE formatter tests. DO NOT USE FOR:
-  HTTP pipeline / WebApplicationFactory end-to-end tests (use the agui-dotnet-integration-tests skill), cross-language
-  TS↔C# server-parity tests (use the cross-language test skill).
+  Use when user says "test AG-UI .NET unit", "write .NET unit tests",
+  or "verify serialization". Author unit tests for AG-UI .NET SDK serialization, protobuf codecs,
+  and server conversion. DO NOT USE FOR: end-to-end tests (use agui-dotnet-integration-tests).
+  Use only while working in the ag-ui project.
 category: forks
 ---
 

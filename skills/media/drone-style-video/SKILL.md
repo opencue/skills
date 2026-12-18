@@ -2,7 +2,8 @@
 slug: muapi-drone-style-video
 name: muapi-drone-style-video
 version: "1.0.0"
-description: Use when the user wants aerial drone-style footage — sweeping bird's-eye views, orbit shots, and flyover sequences for landscapes, architecture, and events.
+description: >-
+  Use when user says "make drone footage", "aerial shot", or "bird's eye video". Generates aerial drone-style footage with sweeping views, orbit shots, and flyover sequences for landscapes, architecture, and events.
 acceptLicenseTerms: true
 category: media
 ---

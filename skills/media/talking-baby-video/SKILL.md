@@ -2,7 +2,8 @@
 slug: muapi-talking-baby-video
 name: muapi-talking-baby-video
 version: "1.0.0"
-description: Use when the user wants a viral-style talking baby video, with custom costumes and scripts.
+description: >-
+  Use when user says "talking baby video", "baby avatar animation", or "make a baby talk". Creates viral-style talking baby videos with optional custom costumes and scripts.
 acceptLicenseTerms: true
 category: media
 ---

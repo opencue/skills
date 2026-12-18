@@ -2,7 +2,10 @@
 slug: muapi-url-to-design
 name: muapi-url-to-design
 version: "1.0.0"
-description: Analyze a website URL and generate a redesigned, improved UI — recreate the visual design with modern aesthetics, better hierarchy, and fresh brand direction.
+description: >-
+  Use when user says "redesign this site", "improve this website UI", or "better
+  demo of this url". Analyzes a website and generates a redesigned, improved UI
+  with modern aesthetics and better hierarchy. NOT for generating from scratch.
 acceptLicenseTerms: true
 ---
 

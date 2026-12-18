@@ -1,8 +1,7 @@
 ---
 name: a2ui-generate-pydantic-models
 description: >-
-  Use only while working in the a2ui project. Automated generator for strongly typed Pydantic v2 data models and
-  basic catalogs across any A2UI protocol version (v0.8, v0.9, v0.9.1, v1.0, etc.).
+  Use when user says "generate pydantic models", "build A2UI catalog", or "type safety schema". Generate strongly typed Pydantic v2 data models and basic catalogs. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

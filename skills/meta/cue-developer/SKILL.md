@@ -1,6 +1,8 @@
 ---
 name: cue-developer
-description: "Build, test, debug, and contribute to cue itself, the TypeScript/Bun profile CLI for Claude Code and Codex. Use when developing cue: skills, MCPs, profiles, resolver/materializer, or PRs."
+description: >-
+  Use when user says "develop cue", "modify cue", or "cue PR".
+  Build, test, debug, and contribute to cue itself, the TypeScript/Bun profile CLI for Claude Code and Codex.
 category: meta
 license: MIT
 allowed-tools: Bash(bun:*), Bash(git:*), Bash(gh:*), Bash(cue:*), Read, Write, Edit, Glob, Grep

@@ -1,6 +1,8 @@
 ---
 name: pipeline
-description: "[OMX] Use when the user wants to sequence orchestration stages or run the $pipeline orchestrator with state persistence and resume support."
+description: >-
+  Use when user says "pipeline", "sequence stages", or "run orchestration".
+  Sequences OMX pipeline stages with state persistence and resume support.
 category: orchestration
 ---
 

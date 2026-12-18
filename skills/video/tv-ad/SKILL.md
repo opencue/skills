@@ -1,6 +1,9 @@
 ---
 name: tv-ad
-description: 'Use when user says "TV ad", "commercial", "brand video with character", "ad with spokesperson", or "VFX commercial", or wants broadcast-quality advertising content with a character.'
+description: >-
+  Use when user says "TV ad", "commercial", or "ad with spokesperson". Creates
+  broadcast-quality TV advertisements with characters, narration, and VFX using
+  MCSLA formulas and Soul ID for consistency. NOT for simple promotional clips.
 tags: [video, advertising, tv, commercial]
 category: video
 version: 1.0.0

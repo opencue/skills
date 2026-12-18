@@ -4,10 +4,9 @@ tags: ffi, c-bindings, cdylib, python, swift, node, go, rust-ffi
 requirements:
 - agent-desktop-ffi
 description: >-
-  C-ABI bindings over agent-desktop's PlatformAdapter. Consumers (Python ctypes, Swift, Node ffi-napi, Go cgo, C++,
-  Ruby fiddle) link libagent_desktop_ffi.{dylib,so,dll} and call `ad_*` functions directly instead of spawning the
-  CLI binary per call. The canonical observe-act workflow is: ad_init → ad_adapter_create[_with_session] → ad_snapshot
-  → read qualified refs (@s8f3k2p9:e5) → ad_execute_by_ref → ad_free_string → ad_adapter_destroy.
+  Use when user says "use FFI bindings", "call agent-desktop from Python", or "link libagent_desktop_ffi". Provides
+  C-ABI bindings for agent-desktop PlatformAdapter, letting Python, Swift, Node, Go, and C++ call ad_* functions
+  directly instead of spawning CLI per call.
 category: forks
 ---
 

@@ -1,7 +1,11 @@
 ---
 name: numerical-optimization-formulation
 version: "26.08.00"
-description: Use when the user needs to formulate a numerical optimization problem (LP, MILP, QP) — concepts, modeling elements, patterns, and parsing problem text into constraints, decisions, objective. No API.
+description: >-
+  Use when user says "formulate an LP problem", "write a MILP model", or
+  "convert this to QP". Provides concepts, modeling elements, patterns, and
+  parses problem text into constraints, decisions, and objective. NOT for
+  solving or running code.
 category: nvidia
 ---
 

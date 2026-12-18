@@ -1,12 +1,9 @@
 ---
 name: agui-dotnet-sdk-docs
 description: >-
-  Use only while working in the ag-ui project. Author, update, and validate the AG-UI .NET SDK documentation pages
-  on the docs.ag-ui.com Mintlify site (under docs/). USE FOR: adding or editing a ".NET SDK" docs page (sdk/dotnet/**/*.mdx),
-  wiring it into the docs.json ".NET" nav group and global anchor, running the docs site locally with mintlify dev,
-  previewing/validating rendered .NET pages, checking the .NET sidebar anchor/icon. DO NOT USE FOR: in-repo dotnet
-  markdown such as sdks/dotnet/AGENTS.md or docs/architecture.md (use agui-dotnet-agents-sync); TypeScript/Python
-  docs pages; product code, tests, or wire types.
+  Use when user says "add .NET SDK docs", "update docs page", or "validate Mintlify site". Authors .NET SDK docs pages
+  (sdk/dotnet/*.mdx), wires to docs.json nav, runs mintlify dev, and validates pages. DO NOT USE FOR: TypeScript/Python
+  docs, product code, tests, or in-repo markdown. Use only while working in the ag-ui project.
 category: forks
 ---
 

@@ -1,7 +1,9 @@
 ---
 name: stitch-remotion
 description: >-
-  Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays
+  Use when user says "make a walkthrough video", "turn my Stitch project into a video", or "animate these screens with
+  Remotion". Generates walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming and
+  text overlays.
 category: forks
 ---
 

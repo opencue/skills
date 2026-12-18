@@ -1,6 +1,9 @@
 ---
 name: memory-pressure
-description: "Use when user says 'free RAM', 'memory is full', 'reclaim memory', 'high memory usage', or shows mem >85%. Pushes idle app.slice pages into zstd-zram. NOT for OOM crashes — use diagnose."
+description: >-
+  Use when user says "free RAM", "memory is full", or "high memory usage".
+  Reclaims memory by pushing idle app.slice pages into zstd-zram compression. NOT
+  for OOM crashes — use diagnose instead.
 category: meta
 ---
 

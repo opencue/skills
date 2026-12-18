@@ -1,9 +1,7 @@
 ---
 name: solidcraft-file-formats
 description: >-
-  Use only while working in the solidcraft project. Use when a SolidCraft change saves something new in a design
-  (a field, a feature type, a kind of name) or changes what older designs mean, and when touching STEP, IGES, 3MF,
-  STL, OBJ, DXF or URDF import and export.
+  Use when user says "solidcraft format change", "pending format file", "step import export", or "iges 3mf stl obj urdf". Handles SolidCraft design file format changes (pending format files), import (STEP/IGES/3MF/STL/OBJ), and export (STEP/3MF/STL/OBJ/URDF) with kernel safety. Use only while working in the solidcraft project.
 category: forks
 ---
 

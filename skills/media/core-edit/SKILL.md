@@ -1,7 +1,8 @@
 ---
 name: muapi-media-editing
 version: 0.1.0
-description: Use when the user wants to edit or enhance images and videos with AI via muapi.ai — prompt-based editing, upscaling, background removal, face swap, lipsync, video effects, and more
+description: >-
+  Use when user says "edit this image", "upscale my photo", or "remove background". Edits and enhances images and videos with AI tools for prompt-based editing, upscaling, background removal, face swap, lipsync, and video effects.
 category: media
 ---
 

@@ -1,6 +1,9 @@
 ---
 name: video-adapt
-description: 'Use when user says "adapt this video", "swap the product in this video", "recreate this ad with my product", or "copy this video style", or provides a video URL and wants a variation.'
+description: >-
+  Use when user says "adapt this video", "swap the product in this video", or "copy
+  this video style". Adapts existing videos by swapping products, characters, or
+  recreating style variations. NOT for creating videos from scratch.
 tags: [video, creative, adaptation, ugc]
 category: video
 version: 1.0.0

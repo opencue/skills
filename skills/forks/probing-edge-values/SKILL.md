@@ -1,13 +1,9 @@
 ---
 name: probing-edge-values
 description: >-
-  Use only while working in the ffmpeg-skill project. Find the option values an ffmpeg-skill tool accepts without
-  anyone having decided what they mean — zero, a negative number, a value far past any real frame or clip — by running
-  tests/edge_values.py over every numeric option in the contract, then reading each call that ran or hung against
-  the option's help, and checking the few properties a tool should keep (doing it twice changes nothing more, an
-  inverse returns the source's shape, the output is what probe.py says). Use when looking for defects nobody has
-  reported, before a tool moves from beta to stable, after adding a numeric option, or when a report says a tool
-  "hung", "wrote a strange file" or "accepted nonsense".
+  Use when user says "test edge values", "check parameter bounds",
+  or "find tool defects". Finds option values that tools accept incorrectly by
+  running edge value tests. Use only while working in the ffmpeg-skill project.
 category: forks
 ---
 

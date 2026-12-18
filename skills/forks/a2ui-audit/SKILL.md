@@ -1,8 +1,7 @@
 ---
 name: a2ui-audit
 description: >-
-  Use only while working in the a2ui project. Main coordination skill to run the blueprint compliance, documentation
-  synchronization, and test quality audits, posting the combined results as a labeled GitHub issue.
+  Use when user says "audit a2ui blueprint compliance", "docs sync check", "test quality audit", or "github issue report". Coordinates blueprint compliance, documentation sync, and test quality audits across all a2ui codebases; publishes combined results as GitHub issue. Use only while working in the a2ui project.
 metadata:
   internal: true
 category: forks

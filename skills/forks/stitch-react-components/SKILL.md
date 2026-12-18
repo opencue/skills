@@ -1,8 +1,9 @@
 ---
 name: stitch-react-components
 description: >-
-  Converts Stitch designs into modular Vite and React components, or syncs/updates existing React components to
-  align with the latest Stitch designs, using system-level networking and AST-based validation.
+  Use when user says "convert Stitch designs to React", "sync components with Stitch", or "build Vite components from
+  my design". Converts Stitch designs into modular Vite and React components, or updates existing ones, using AST-
+  based validation.
 category: forks
 ---
 

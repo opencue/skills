@@ -1,9 +1,7 @@
 ---
 name: managing-python-releases
 description: >-
-  Use only while working in the ffmpeg-skill project. Manages Python library releases including semantic versioning,
-  changelog maintenance (Keep a Changelog format), release automation with GitHub Actions, and deprecation workflows.
-  Use when planning releases, writing changelogs, automating release pipelines, or communicating breaking changes.
+  Use when user says "plan python release", "write changelog", "automate release pipeline", or "semantic versioning". Manages Python library releases: semantic versioning, Keep a Changelog format, GitHub Actions automation, deprecation warnings. Use only while working in the ffmpeg-skill project.
 category: forks
 ---
 

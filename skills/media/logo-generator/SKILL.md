@@ -2,7 +2,8 @@
 slug: muapi-logo-generator
 name: muapi-logo-generator
 version: "1.0.0"
-description: Use when the user wants to make a logo for a brand or company — fast, focused, single polished output with clean vector aesthetic and accurate brand name text.
+description: >-
+  Use when user says "make a logo", "logo for my company", or "quick brand logo". Generates one fast, focused, polished logo with a clean vector aesthetic and accurate brand name text.
 acceptLicenseTerms: true
 category: media
 ---

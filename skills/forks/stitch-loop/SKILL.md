@@ -1,7 +1,7 @@
 ---
 name: stitch-loop
 description: >-
-  Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern
+  Use when user says "stitch build loop", "autonomous website build", "baton passing", or "next-prompt.md". Teaches autonomous iterative website building via Stitch MCP: read baton, generate page, integrate, write next baton, persist metadata. Use only while working in the stitch-skills project.
 category: forks
 ---
 

@@ -2,7 +2,8 @@
 slug: muapi-rednote-cover
 name: muapi-rednote-cover
 version: "1.0.0"
-description: Create a Xiaohongshu (RedNote/小红书) style cover image — vibrant, lifestyle-focused, with aesthetic typography overlay suitable for the Chinese social platform.
+description: >-
+  Use when user says "make a RedNote cover", "xiaohongshu style image", or "chinese social media graphic". Creates vibrant Xiaohongshu-style cover images with aesthetic typography overlay for Chinese social platform.
 acceptLicenseTerms: true
 ---
 

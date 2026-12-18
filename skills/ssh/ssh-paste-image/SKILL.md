@@ -1,9 +1,9 @@
 ---
 name: ssh-paste-image
 description: >-
-  Use when the user wants to paste a local clipboard image into Claude Code
-  running over SSH, says "paste image over ssh", "can't paste images on the
-  remote", "send screenshot to remote claude", or "/paste-image".
+  Use when user says "paste image over ssh", "send screenshot to remote claude", or "/paste-image". Bridges a local
+  clipboard image to Claude Code running over SSH: a local daemon serves the PNG and the remote client pulls it
+  through the SSH connection.
 tags: [ssh, clipboard, image, remote, paste]
 category: ssh
 triggers: ["paste image over ssh", "can't paste images on the remote", "/paste-image", "send screenshot to remote claude", "paste clipboard image remote"]

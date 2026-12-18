@@ -2,7 +2,10 @@
 slug: muapi-chibi-collage-effect
 name: muapi-chibi-collage-effect
 version: "1.0.0"
-description: Use when the user wants a "chibi clone sticker diary" image from a real photo — the person stays photorealistic, surrounded by kawaii chibi mini-clones, doodles, and handwritten captions.
+description: >-
+  Use when the user wants a "chibi clone sticker diary" image from a real
+  photo. The person stays photorealistic, surrounded by kawaii chibi
+  mini-clones, doodles, and handwritten captions.
 acceptLicenseTerms: true
 category: media
 ---

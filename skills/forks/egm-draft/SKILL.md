@@ -3,9 +3,7 @@ name: egm-draft
 license: Apache-2.0
 disable-model-invocation: true
 description: >-
-  Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This
-  is the second step in the Elephant-Goldfish (EGM) feature flow. Use when you are ready to write a design doc after
-  aligning on requirements + solution.
+  Use when user says "draft design document", "egm draft", "write design doc after brainstorm", or "section by section design". Drafts design documents section-by-section from egm-brainstorm concepts brief with approval gates, artifact-first delivery, and plain-English constraints. Use only while working in the elephant-goldfish-model project.
 category: forks
 ---
 

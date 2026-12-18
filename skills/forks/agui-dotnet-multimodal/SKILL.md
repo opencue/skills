@@ -1,13 +1,9 @@
 ---
 name: agui-dotnet-multimodal
 description: >-
-  Use only while working in the ag-ui project. Send images and other binary/file content to an AG-UI agent with
-  the AG-UI .NET SDK — attach pictures (or audio, PDFs, etc.) to a user message so a multimodal model can see them.
-  USE FOR: building a user ChatMessage with mixed content parts (TextContent plus DataContent for inline bytes,
-  or UriContent for a hosted URL); choosing inline bytes vs a URL reference; setting the correct media type; sending
-  the message through AGUIChatClient so the content parts cross the AG-UI wire to a vision/multimodal model. DO
-  NOT USE FOR: plain text chat (use agui-dotnet-streaming-chat); tool calls (use agui-dotnet-server-tools / agui-dotnet-client-tools);
-  structured shared state (use agui-dotnet-shared-state); reasoning traces, interrupts, generative UI, or protobuf.
+  Use when user says "send image to agent", "multimodal chat in .NET", or "attach picture to message". Sends images
+  and binary content to AG-UI agents via .NET SDK using DataContent (inline bytes) or UriContent (hosted URLs).
+  DO NOT USE FOR: plain text chat; tool calls; shared state; reasoning traces. Use only while working in the ag-ui project.
 category: forks
 ---
 

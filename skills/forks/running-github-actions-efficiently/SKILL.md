@@ -1,11 +1,7 @@
 ---
 name: running-github-actions-efficiently
 description: >-
-  Use only while working in the ffmpeg-skill project. Cut GitHub Actions minutes and wall-clock time without losing
-  coverage — the OS billing multiplier (macOS 10x / Windows 2x / Linux 1x), trigger hygiene that stops push+pull_request
-  double-firing, concurrency that cancels superseded runs, dependency caching keyed on lockfiles, matrix discipline,
-  and auditing scheduled crons that bill 24/7. Use when CI is burning included minutes, when runs feel slow, when
-  setting up a new repo's workflows, or when reviewing an existing workflow for waste.
+  Use when user says "ci burning minutes", "github actions slow", "optimize workflow", or "macos 10x multiplier". Cuts GitHub Actions minutes and wall-clock time: OS billing multipliers, trigger hygiene, concurrency cancellation, lockfile-keyed caching, matrix discipline, cron auditing. Use only while working in the ffmpeg-skill project.
 category: forks
 ---
 

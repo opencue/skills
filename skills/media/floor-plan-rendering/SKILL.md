@@ -2,7 +2,8 @@
 slug: muapi-floor-plan-rendering
 name: muapi-floor-plan-rendering
 version: "1.0.0"
-description: Use when the user wants to design a 2D floor plan and convert it into a realistic, high-quality 3D architectural rendering.
+description: >-
+  Use when user says "make a floor plan", "3d building render", or "architectural visualization". Designs 2D floor plans and converts them into realistic 3D architectural renderings.
 acceptLicenseTerms: true
 category: media
 ---

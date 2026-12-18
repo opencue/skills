@@ -1,6 +1,9 @@
 ---
 name: find-skills
-description: 'Use when user says "find skills for X", "search for skills", or "what skills exist for Y" — searches GitHub for open-source Claude Code skills and adds the best ones to the active profile.'
+description: >-
+  Use when user says "find skills for X", "search for skills",
+  or "what skills exist for Y". Searches GitHub for open-source Claude Code skills,
+  evaluates quality criteria, and adds the best ones to the active profile.
 tags: [meta, cue, research, skills]
 category: research
 version: 1.0.0

@@ -1,11 +1,9 @@
 ---
 name: ci-pipeline-synthesizer
 description: >-
-  Use only while working in the ffmpeg-skill project. Generate GitHub Actions CI/CD pipeline configurations for
-  automated building and testing of library and package projects. Use when creating or updating CI workflows for
-  npm packages, Python packages, Go modules, Rust crates, or other library projects that need automated build and
-  test pipelines. Includes templates for common package ecosystems with best practices for dependency caching, matrix
-  testing, and artifact publishing.
+  Use when user says "generate CI workflow", "create GitHub Actions", or "bootstrap CI".
+  Generates GitHub Actions CI/CD pipeline configurations for npm, Python, Go, Rust projects
+  with dependency caching and matrix testing. Use only while working in the ffmpeg-skill project.
 category: forks
 ---
 

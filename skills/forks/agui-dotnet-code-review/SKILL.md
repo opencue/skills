@@ -1,13 +1,7 @@
 ---
 name: agui-dotnet-code-review
 description: >-
-  Use only while working in the ag-ui project. Review C#/.NET code changes to the AG-UI .NET SDK (sdks/dotnet/)
-  against its specific conventions and architectural rules — AOT serialization, the "no ASP.NET in src/" boundary,
-  the PublicAPI analyzer workflow, wire compatibility with the TypeScript reference, and the house style (sealed/no-records/ConfigureAwait).
-  Runs a phased, rule-by-rule review. USE FOR: reviewing a PR, diff, or branch that touches sdks/dotnet/; checking
-  a new event/message type; verifying serialization, package placement, or public-API changes in the .NET SDK. DO
-  NOT USE FOR: generic C# style nits already enforced by analyzers/EditorConfig; reviewing the TypeScript SDK (sdks/typescript/)
-  or Python SDK (sdks/python/); writing new features (only flag violations, never rewrite code).
+  Use when user says "review this PR", "review AG-UI .NET changes", or "check wire compatibility". Reviews C#/.NET changes to the AG-UI .NET SDK against its house rules — AOT serialization, wire compatibility with the TypeScript reference, the PublicAPI analyzer, and house style — and reports findings per rule. Use only while working in the ag-ui project. DO NOT USE FOR: generic style nits already enforced by analyzers, or reviewing the TypeScript and Python SDKs.
 category: forks
 ---
 

@@ -2,7 +2,8 @@
 slug: muapi-product-showcase-video
 name: muapi-product-showcase-video
 version: "1.0.0"
-description: Use when the user wants a dynamic product ad video — explosive ingredient arrangements around the product, then animated into realistic motion.
+description: >-
+  Use when user says "make a product showcase video", "ingredient explosion", or "dynamic ad". Creates dynamic product showcase videos with exploding ingredients arranged around products, then animated into realistic motion.
 acceptLicenseTerms: true
 category: media
 ---

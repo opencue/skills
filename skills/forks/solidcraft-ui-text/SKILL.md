@@ -1,9 +1,9 @@
 ---
 name: solidcraft-ui-text
 description: >-
-  Use only while working in the solidcraft project. Use when adding or changing any user-visible text in SolidCraft:
-  a label, tooltip, message, command label or a new language. Covers the message catalogs in assets/locales, sorted
-  lists, which locales a new key needs, UK English and terminology.
+  Use when user says "add a SolidCraft label", "add a translation", or "change a tooltip". Covers message catalogs in
+  assets/locales, sorted lists, locales a new key needs, UK English and terminology. Use only while working in the
+  solidcraft project.
 category: forks
 ---
 

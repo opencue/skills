@@ -2,7 +2,8 @@
 slug: muapi-couple-grid-creator
 name: muapi-couple-grid-creator
 version: "1.0.0"
-description: Use when the user wants a stylized 6-box grid featuring a couple in various romantic poses and outfits, with each pose framed inside a unique cardboard box packaging.
+description: >-
+  Use when user says "make a couple grid", "romantic poses", or "packaging photo". Creates stylized 6-box grid layouts featuring couples in romantic poses, each framed in unique cardboard packaging.
 acceptLicenseTerms: true
 category: media
 ---

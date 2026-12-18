@@ -1,7 +1,8 @@
 ---
 name: muapi-cinema-director
 version: 0.1.0
-description: Use when the user wants to direct cinematic AI video — translates creative intent into technical cinematographic directives for Veo3, Kling, and Luma video models via muapi.ai
+description: >-
+  Use when user says "direct a cinematic video", "cinematography directives", or "Veo3 camera shot plan". Directs cinematic AI video by translating creative intent into technical cinematographic directives for Veo3, Kling and Luma models via muapi.ai.
 category: media
 ---
 

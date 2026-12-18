@@ -1,13 +1,7 @@
 ---
 name: verifying-external-behavior
 description: >-
-  Use only while working in the ffmpeg-skill project. Confirms what a third-party library, remote API, build backend,
-  or scraped document actually does before writing code that depends on it — throwaway probes that run in seconds,
-  permissive clients that forward wrong arguments instead of rejecting them, per-endpoint docs that don't generalize,
-  response shapes that make a "fast path" always-false, fakes that encode your assumption rather than the service's
-  behavior, and dry-runs that skip the step that fails. Use when integrating a new dependency or endpoint, writing
-  a tolerated-status or error branch, choosing a client argument name, testing against a fake, or reviewing code
-  that asserts an upstream contract.
+  Use when user says "verify API", "check library behavior", or "probe endpoint". Confirm external behavior before code depends on it. Use only while working in the ffmpeg-skill project.
 category: forks
 ---
 

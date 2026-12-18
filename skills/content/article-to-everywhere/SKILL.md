@@ -1,6 +1,9 @@
 ---
 name: article-to-everywhere
-description: 'Use when user says "/article-to-everywhere", "repurpose this article", or "send everywhere", or has a finished article and wants per-platform copy for X, LinkedIn, Substack, and Reddit.'
+description: >-
+  Use when user says "repurpose this article", "send everywhere", or "post on all
+  platforms". Derives per-platform copy from a finished article for X, LinkedIn,
+  Substack, and Reddit. NOT for writing from scratch.
 allowed-tools: Read, Write, Edit, Bash(Bash:*)
 category: content
 ---

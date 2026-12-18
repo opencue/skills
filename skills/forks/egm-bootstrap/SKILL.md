@@ -3,7 +3,7 @@ name: egm-bootstrap
 license: Apache-2.0
 disable-model-invocation: true
 description: >-
-  Bootstrap directory README.md files across a repository subtree.
+  Use when user says "create README", "bootstrap docs", or "add readme files". Bootstrap README.md files across repository.
 category: forks
 ---
 

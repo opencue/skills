@@ -1,9 +1,7 @@
 ---
 name: solidcraft-preferences
 description: >-
-  Use only while working in the solidcraft project. Use when a SolidCraft change alters a default behaviour, an
-  existing shortcut or the look users already have, or adds a setting in Preferences. Covers keeping the old behaviour
-  behind a preference and the PR's 'Changes a default' line.
+  Use when user says "solidcraft change default", "add preference", "changes a default line", or "old behaviour behind setting". Manages SolidCraft preferences and defaults: keeps old behavior behind new settings, documents PR 'Changes a default' line, updates prefs.rs catalog. Use only while working in the solidcraft project.
 category: forks
 ---
 

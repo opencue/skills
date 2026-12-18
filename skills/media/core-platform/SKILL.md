@@ -1,7 +1,9 @@
 ---
 name: muapi-platform
 version: 0.1.0
-description: Use when setting up muapi.ai or polling generation jobs — configure API keys, test connectivity, and poll for async generation results
+description: >-
+  Use when user says "configure muapi key", "poll generation job", or "test
+  API key". Setup and polling utilities for the muapi.ai platform.
 category: media
 ---
 

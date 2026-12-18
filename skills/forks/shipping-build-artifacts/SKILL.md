@@ -1,12 +1,9 @@
 ---
 name: shipping-build-artifacts
 description: >-
-  Use only while working in the ffmpeg-skill project. Make the build step a real gate on what you actually distribute
-  — build scripts that warn and exit 0 on a missing input, size checks with only an upper bound, hand-maintained
-  file lists that drift from the entrypoints they must cover, committed bundles that go stale when only the source
-  changes, GNU-only shell in release scripts that aborts on the other OS, and verification that runs against the
-  source tree instead of the artifact. Use when writing or reviewing a build/package script, a `dist/` copy step,
-  a release workflow that uploads a zip or installer, or a committed compiled asset.
+  Use when user says "fix build script", "verify build artifacts", or "check release packaging". Ensures build
+  scripts fail on missing inputs, bound artifact sizes both ways, derive file lists from entrypoints, and verify
+  artifacts before publishing. Use only while working in the ffmpeg-skill project.
 category: forks
 ---
 

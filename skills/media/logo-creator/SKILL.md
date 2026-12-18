@@ -1,7 +1,8 @@
 ---
 name: muapi-logo-creator
 version: 0.1.0
-description: Use when the user wants to engineer professional-grade brand logos using geometric primitives and negative space — generates minimalist, scalable vector-style marks via muapi.ai
+description: >-
+  Use when user says "engineer a brand logo", "minimalist geometric logo", or "negative space logo". Creates professional-grade brand logos from geometric primitives and negative space, generating minimalist, scalable vector-style marks via muapi.ai.
 category: media
 ---
 

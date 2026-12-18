@@ -2,7 +2,10 @@
 slug: muapi-cartoon-dance-animation
 name: muapi-cartoon-dance-animation
 version: "1.0.0"
-description: Use when the user wants to convert a photo of a person into a Pixar-style 3D cartoon character, then animate it using a reference dance or motion video.
+description: >-
+  Use when user says "cartoon my photo", "3d character animation", or "pixar dance
+  video". Converts a photo into a Pixar-style 3D cartoon character and animates it
+  using a reference dance or motion video. NOT for simple face swaps.
 acceptLicenseTerms: true
 category: media
 ---

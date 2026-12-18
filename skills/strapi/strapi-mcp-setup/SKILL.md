@@ -1,6 +1,9 @@
 ---
 name: strapi-mcp-setup
-description: 'Use when connecting an AI client to Strapi over MCP: the built-in content-management MCP server and the Kapa-powered Strapi Docs MCP server. Covers enabling, tokens, wiring.'
+description: >-
+  Use when user says "connect Strapi to MCP", "Claude Code Strapi integration", or
+  "AI content management". Wires AI clients to Strapi's content-management and
+  docs MCP servers. NOT for deploying Strapi.
 tags: [strapi, mcp, ai, content-management, claude-code]
 ---
 

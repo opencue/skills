@@ -1,10 +1,8 @@
 ---
 name: itsaplan-code-review
 description: >-
-  Use only while working in the itsaplan project. Use when reviewing code — a diff, a merge request, a file, a directory,
-  or a feature. Produces structured code-review findings, filters out false positives and nitpicks, and prints a
-  concise verdict report. Trigger when the user asks to review a diff, review an MR, or check code for bugs, security
-  issues, or rule violations.
+  Use when user says "review this code", "check this diff", or "review the MR". Produces structured code-review
+  findings with verdict report, filtering false positives and nitpicks. Use only while working in the itsaplan project.
 category: forks
 ---
 

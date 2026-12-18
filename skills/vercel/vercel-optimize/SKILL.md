@@ -1,6 +1,9 @@
 ---
 name: vercel-optimize
-description: "Use for Vercel cost and performance optimization on deployed projects, especially Next.js, SvelteKit, Nuxt, and limited Astro apps. Collect Vercel metrics, usage, project config, and code scan results first; investigate only metric-backed candidates; produce ranked recommendations grounded in verified files and version-aware Vercel/framework docs. Trigger for Vercel bill reduction, slow or expensive routes, caching opportunities, Function Invocations, Build Minutes, Fast Data Transfer, Core Web Vitals, Bot Management, Fluid compute, or cost breakdown requests."
+description: >-
+  Use when user says "reduce Vercel bill", "slow route fix", or "cache optimization".
+  Performs observability-first Vercel optimization audits on Next.js, SvelteKit, Nuxt.
+  NOT for general deployment issues.
 metadata:
   version: "1.2.0"
 ---

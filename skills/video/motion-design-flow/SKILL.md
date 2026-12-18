@@ -1,6 +1,9 @@
 ---
 name: motion-design-flow
-description: 'Use when user says "motion design", "animate this logo", "product animation", "animated infographic", or "motion graphics", or wants dynamic visual content that isn''t live-action footage.'
+description: >-
+  Use when user says "motion design", "animate this logo", or "product animation".
+  Creates dynamic motion design content including logo animations, product spins,
+  infographics, and reference animations. NOT for live-action video generation.
 tags: [video, motion-design, animation, graphics]
 category: video
 version: 1.0.0

@@ -1,8 +1,9 @@
 ---
 name: a2ui-blueprint-compliance
 description: >-
-  Use only while working in the a2ui project. Verification of platform codebase blueprint compliance against the
-  latest module blueprints.
+  Use when user says "check blueprint compliance", "audit the module blueprints", or "post the weekly compliance
+  report". Verifies the platform codebase against the latest module blueprints and files a report issue. Use only
+  while working in the a2ui project.
 metadata:
   internal: true
 category: forks

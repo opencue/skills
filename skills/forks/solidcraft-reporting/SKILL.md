@@ -1,10 +1,9 @@
 ---
 name: solidcraft-reporting
 description: >-
-  Use only while working in the solidcraft project. Use when a SolidCraft user says something went wrong - the app
-  crashed or closed, a command failed or gave the wrong shape, a number is off, a design no longer rebuilds, something
-  hangs - and wants it reported or fixed upstream. Turns the problem into a minimal, reproducible bug report with
-  exact steps, a command script, expected and actual results and a screenshot.
+  Use when user says "report a bug", "file an issue", or "something broke in SolidCraft". Turns problems into
+  minimal reproducible bug reports with exact steps, command scripts, expected/actual results, and screenshots.
+  Use only while working in the solidcraft project.
 category: forks
 ---
 
