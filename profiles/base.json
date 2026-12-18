@@ -9,7 +9,6 @@
     "github",
     "gh-fix-ci",
     "code-review",
-    "security-best-practices",
-    "colony"
+    "security-best-practices"
   ]
 }

@@ -1,7 +1,7 @@
 ---
 name: workspace-recipes
 description: >
-  Use when user says "spawn a new shop", "new medusa shop", "clean disk", "agent tree", or "rebuild colony cli". Workspace-specific recipes from ~/Documents/Justfile. For generic `just` syntax use the `just` skill.
+  Use when user says "spawn a new shop", "new medusa shop", "clean disk", or "agent tree". Workspace-specific recipes from ~/Documents/Justfile. For generic `just` syntax use the `just` skill.
 category: meta
 ---
 
@@ -39,19 +39,12 @@ For the underlying `just` tool itself (discovery flags, syntax), see the `just` 
 | `just skills` | List skill categories under `soul/skills/skills/` |
 | `just mcps` | List MCP servers under `soul/mcps/mcps/` |
 
-### Recovery
-
-| Command | What it does |
-|---------|--------------|
-| `just colony-rebuild` | `pnpm install && pnpm --filter colonyq build` in `recodee/colony/`. Run this if the colony Stop/SessionStart hooks start failing with `Cannot find module '/home/deadpool/Documents/recodee/colony/apps/cli/dist/index.js'`, usually after `just clean` wipes `dist/`. |
-
 ## When to invoke
 
 - User asks to "spawn / create / start a new (medusa) shop" → `just new-shop NAME`
 - User asks to "clean / free disk space / wipe node_modules" → `just clean-dry` first to confirm scale, then `just clean`
 - User asks to "show disk usage" → `just disk` then `just df`
 - User asks to "list / find AGENTS.md" → `just agent-tree`
-- User asks to "fix colony hook" or sees the colony Cannot-find-module error → `just colony-rebuild`
 
 ## Reading the Justfile
 
